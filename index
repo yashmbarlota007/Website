@@ -1,0 +1,2208 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yash Marketing | Tech-Driven B2B Mobile Accessories Distributor</title>
+  <meta name="description" content="Established in 2003 in Ahilyanagar (Ahmednagar), Maharashtra. Tech-driven B2B mobile accessories distributor serving 500+ active dealers with 8+ direct authorized brands: boAt, Portronics, JBL, Hikvision Memory Cards & USB Pendrives, GoBoult, Velocity, Knockout & Stuffcool." />
+  <meta name="theme-color" content="#0B1F4B" />
+  <link rel="canonical" href="https://www.yashmarketing.co/" />
+
+  <!-- Open Graph / WhatsApp Link Preview Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Yash Marketing" />
+  <meta property="og:url" content="https://www.yashmarketing.co/" />
+  <meta property="og:title" content="Yash Marketing | Tech-Driven B2B Mobile Accessories Distributor" />
+  <meta property="og:description" content="Est. 2003 • 23+ Years of Trust & Goodwill • 500+ Active Dealers • 8+ Direct Authorized Brands • 24x7 Dealer Ordering App & Easy Daily Collection System." />
+  <meta property="og:image" content="https://www.yashmarketing.co/og-preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter / X Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Yash Marketing | Tech-Driven B2B Mobile Accessories Distributor" />
+  <meta name="twitter:description" content="23+ Years Legacy (Est. 2003) • 500+ Active Dealers • 8+ Direct Brands • Wadiya Park, Ahilyanagar." />
+  <meta name="twitter:image" content="https://www.yashmarketing.co/og-preview.jpg" />
+
+  <!-- Inline Official Pure White Square YM Serif Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='%23FFFFFF' stroke='%23DCE3EE' stroke-width='2'/%3E%3Ctext x='20' y='44' text-anchor='middle' font-family='Georgia, Tinos, serif' font-weight='700' font-size='32' fill='%23E60000'%3EY%3C/text%3E%3Ctext x='44' y='44' text-anchor='middle' font-family='Georgia, Tinos, serif' font-weight='700' font-size='32' fill='%23222222'%3EM%3C/text%3E%3C/svg%3E" />
+
+  <!-- Official Brand Style Sheet Fonts: Open Sans, Tinos (Heritage), JetBrains Mono (Technical IDs) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Open+Sans:wght@400;600;700;800&family=Tinos:wght@700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pureWhite: '#FFFFFF',
+            coolSlate: '#F4F6F9',
+            deepNavy: '#0B1F4B',
+            royalBlue: '#1245A8',
+            charcoal: '#222222',
+            crimson: '#E60000',
+            crimsonHover: '#C40000',
+            hairline: '#DCE3EE',
+            mutedSlate: '#526075',
+          },
+          fontFamily: {
+            sans: ['"Open Sans"', 'sans-serif'],
+            serif: ['"Tinos"', 'Georgia', 'serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --pure-white: #FFFFFF;
+      --cool-slate: #F4F6F9;
+      --deep-navy: #0B1F4B;
+      --royal-blue: #1245A8;
+      --charcoal: #222222;
+      --crimson: #E60000;
+      --crimson-hover: #C40000;
+      --hairline: #DCE3EE;
+      --muted-slate: #526075;
+    }
+
+    html {
+      scroll-padding-top: 84px;
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #FFFFFF;
+      color: #222222;
+      overflow-x: clip;
+    }
+
+    /* Official Flat Pure White YM Wordmark Card (Never Cropped, Never Recolored) */
+    .ym-wordmark-card {
+      background: #FFFFFF;
+      border: 1px solid #DCE3EE;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(11, 31, 75, 0.16);
+      display: inline-flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    /* Architectural Blueprint Grids */
+    .grid-light {
+      background-image:
+        linear-gradient(to right, rgba(11, 31, 75, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(11, 31, 75, 0.04) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    .grid-navy {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+
+    /* Deep Navy & Royal Blue Clamshell Vault Doors */
+    .vault-door {
+      background: linear-gradient(145deg, #0B1F4B 0%, #1245A8 52%, #0B1F4B 100%);
+      will-change: transform;
+    }
+    .vault-door::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 32px 32px;
+      pointer-events: none;
+    }
+
+    /* Infinite Brand Logo Marquee */
+    @keyframes marqueeTrack {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marqueeTrack 28s linear infinite;
+    }
+    .animate-marquee:hover {
+      animation-play-state: paused;
+    }
+
+    /* Laser & Pulse Animations */
+    @keyframes laserSweepY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(74px); }
+    }
+    .animate-laser-y {
+      animation: laserSweepY 1.8s ease-in-out infinite;
+    }
+
+    @keyframes crimsonPulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.85); opacity: 0.14; }
+    }
+    .crimson-ping::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: #E60000;
+      animation: crimsonPulse 1.8s ease-out infinite;
+    }
+
+    /* Smart Retail Shelf Auto-Refill Transitions */
+    .retail-shelf {
+      transition: border-color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease, transform 0.25s ease;
+    }
+    .retail-shelf.shelf-filled {
+      border-color: #E60000;
+      background-color: #102B66;
+      box-shadow: 0 8px 24px rgba(230, 0, 0, 0.22);
+    }
+    .retail-shelf.shelf-active {
+      border-color: #E60000;
+      box-shadow: 0 0 30px rgba(230, 0, 0, 0.42);
+      transform: translateY(-2px);
+    }
+    .retail-shelf .shelf-empty-view {
+      transition: opacity 0.28s ease, transform 0.28s ease;
+    }
+    .retail-shelf .shelf-filled-view {
+      opacity: 0;
+      transform: translateY(8px) scale(0.96);
+      transition: opacity 0.32s ease, transform 0.32s ease;
+      pointer-events: none;
+    }
+    .retail-shelf.shelf-filled .shelf-empty-view {
+      opacity: 0;
+      transform: scale(0.95);
+      pointer-events: none;
+    }
+    .retail-shelf.shelf-filled .shelf-filled-view {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="antialiased selection:bg-crimson selection:text-white bg-pureWhite text-charcoal">
+
+  <!-- TOP 3PX YASH CRIMSON RED SCROLL PROGRESS BAR -->
+  <div class="fixed top-0 left-0 right-0 h-[3px] z-50 bg-deepNavy/25 pointer-events-none">
+    <div id="scrollBar" class="h-full bg-crimson origin-left" style="width: 100%; transform: scaleX(0);"></div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 1. FIXED DEEP NAVY NAVIGATION BAR (PURE WHITE YM WORDMARK CARD)       -->
+  <!-- ===================================================================== -->
+  <header class="fixed top-[3px] left-0 right-0 z-40 bg-deepNavy border-b border-royalBlue/50 shadow-md">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-[74px] flex items-center justify-between gap-2 min-w-0">
+
+      <!-- Flat Pure White YM Primary Wordmark Card -->
+      <a href="#act1" class="ym-wordmark-card px-2.5 sm:px-3.5 py-1.5 sm:py-2 -mb-2 sm:-mb-3 z-10 hover:shadow-lg transition-shadow" aria-label="Yash Marketing Home">
+        <span class="ym-logo-slot" data-size="nav"></span>
+      </a>
+
+      <!-- Center Desktop Navigation Links -->
+      <nav class="hidden xl:flex items-center gap-4 text-[11px] font-bold uppercase tracking-wider text-white/85">
+        <a href="#act2" class="hover:text-white transition-colors">Vision</a>
+        <a href="#act3" class="hover:text-white transition-colors">B.E.S.T.</a>
+        <a href="#whyChooseUs" class="hover:text-white transition-colors">Why Us</a>
+        <a href="#act4" class="hover:text-white transition-colors">Smart Shelf</a>
+        <a href="#showroom" class="hover:text-white transition-colors">Showroom</a>
+        <a href="#liveApps" class="hover:text-white transition-colors">Live Apps</a>
+        <a href="#videosOffice" class="hover:text-white transition-colors">Videos</a>
+        <a href="#franchise" class="hover:text-white transition-colors">Franchise</a>
+        <a href="#b2bSoftware" class="hover:text-white transition-colors">B2B Software</a>
+      </nav>
+
+      <!-- Right CTA + Mobile Menu Toggle -->
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <a href="#partner" class="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 sm:py-2.5 rounded-xl bg-crimson hover:bg-crimsonHover text-white font-bold text-[11px] sm:text-xs tracking-wide shadow-sm transition-colors whitespace-nowrap">
+          <span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+          <span>Order / Partner</span>
+        </a>
+        <button id="mobileNavBtn" type="button" class="xl:hidden p-2 rounded-xl border border-white/25 bg-royalBlue/30 text-white hover:bg-royalBlue/60" aria-label="Toggle Menu" aria-expanded="false">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Responsive Drawer Menu -->
+    <div id="mobileNavMenu" class="hidden xl:hidden bg-pureWhite border-t border-hairline px-4 py-4 space-y-1 shadow-xl">
+      <a href="#act2" class="mob-item block px-3 py-2 rounded-xl text-sm font-bold text-deepNavy hover:bg-coolSlate">Founder's Vision (Est. 2003)</a>
+      <a href="#act3" class="mob-item block px-3 py-2 rounded-xl text-sm font-bold text-crimson bg-coolSlate">B.E.S.T. 4 Core Pillars</a>
+      <a href="#whyChooseUs" class="mob-item block px-3 py-2 rounded-xl text-sm font-semibold text-charcoal hover:bg-coolSlate">Why Choose Us</a>
+      <a href="#act4" class="mob-item block px-3 py-2 rounded-xl text-sm font-bold text-royalBlue hover:bg-coolSlate">Smart Retail Shelf Auto-Refill</a>
+      <a href="#showroom" class="mob-item block px-3 py-2 rounded-xl text-sm font-semibold text-charcoal hover:bg-coolSlate">3-Step Onboarding &amp; Showroom</a>
+      <a href="#liveApps" class="mob-item block px-3 py-2 rounded-xl text-sm font-bold text-crimson hover:bg-coolSlate">Live Apps Suite (Preview)</a>
+      <a href="#videosOffice" class="mob-item block px-3 py-2 rounded-xl text-sm font-semibold text-charcoal hover:bg-coolSlate">Videos &amp; Office Gallery</a>
+      <a href="#franchise" class="mob-item block px-3 py-2 rounded-xl text-sm font-semibold text-charcoal hover:bg-coolSlate">Franchise Opportunity</a>
+      <a href="#b2bSoftware" class="mob-item block px-3 py-2 rounded-xl text-sm font-semibold text-charcoal hover:bg-coolSlate">B2B Automation Software</a>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. ACT 1 — CORPORATE B2B HERO SECTION                                 -->
+  <!-- ===================================================================== -->
+  <section id="act1" class="relative bg-pureWhite grid-light pt-[94px] sm:pt-[114px] pb-14 sm:pb-20 border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-12 sm:mb-14">
+
+        <!-- Left Column: Heritage Badge, Headline, 8 Direct Brands, 3 CTAs -->
+        <div class="lg:col-span-6 space-y-5 min-w-0">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-full bg-coolSlate border border-hairline shadow-sm max-w-full">
+            <span class="relative w-2 h-2 rounded-full bg-crimson crimson-ping shrink-0"></span>
+            <span class="font-serif font-bold text-xs sm:text-sm text-crimson tracking-wide">Est. 2003</span>
+            <span class="text-hairline">•</span>
+            <span class="font-sans font-bold text-[10px] sm:text-xs tracking-wider text-deepNavy uppercase">Tech-Driven B2B Mobile Accessories Distributor</span>
+          </div>
+
+          <h1 class="font-sans font-extrabold text-3xl sm:text-5xl lg:text-[54px] tracking-tight text-deepNavy leading-[1.08] break-words">
+            Trust &amp; Goodwill of <span class="text-crimson">23+ Years.</span>
+          </h1>
+
+          <p class="text-sm sm:text-base text-mutedSlate leading-relaxed max-w-xl">
+            Direct Authorized B2B Wholesale Distributor serving <strong class="text-deepNavy font-bold">500+ Active Dealers</strong> across Ahilyanagar (Ahmednagar) District &amp; nearby markets — <strong class="text-charcoal font-semibold">boAt, Portronics, JBL, Hikvision Storage, GoBoult, Velocity, Knockout &amp; Stuffcool.</strong>
+          </p>
+
+          <!-- 3 Executive CTAs -->
+          <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-1">
+            <a href="#partner" data-preset="New Dealer & Ordering App Access" class="preset-cta px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl bg-crimson hover:bg-crimsonHover text-white font-bold text-xs sm:text-sm shadow-md transition-colors">
+              Become a Dealer
+            </a>
+            <a href="#franchise" class="px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl border-2 border-deepNavy text-deepNavy hover:bg-deepNavy hover:text-white font-bold text-xs sm:text-sm transition-colors">
+              Get Franchise
+            </a>
+            <a href="#b2bSoftware" class="px-4 sm:px-5 py-3 sm:py-3.5 rounded-xl bg-coolSlate border border-royalBlue/30 text-royalBlue hover:bg-royalBlue hover:text-white font-bold text-xs sm:text-sm transition-colors">
+              Automate Your Business
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Deep Navy Official Partner Endorsement Lockup Card -->
+        <div class="lg:col-span-6 min-w-0">
+          <div class="rounded-3xl bg-gradient-to-br from-deepNavy via-[#0E2B6B] to-royalBlue text-white p-5 sm:p-6 shadow-[0_20px_50px_rgba(11,31,75,0.22)] border border-royalBlue/50">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-4 border-b border-white/15">
+              <div class="ym-wordmark-card px-3 py-1.5">
+                <span class="ym-logo-slot" data-size="card"></span>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-crimson text-white font-bold text-[10px] tracking-wider uppercase">
+                8+ Direct Brands • 100% GST
+              </span>
+            </div>
+
+            <div class="text-[11px] font-bold uppercase tracking-wider text-white/80 mb-3">
+              Official Partner Endorsement Lockup
+            </div>
+            <!-- 2x4 Grid of Exact Original 8 Partner Brand Logos -->
+            <div id="heroBrandLockupGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-5"></div>
+
+            <!-- 3 Crisp USP Highlight Bars -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-3 border-t border-white/15 text-xs">
+              <div class="px-3 py-2 rounded-xl bg-white/10 border border-white/15 font-bold text-center">
+                24x7 Dealer Ordering App
+              </div>
+              <div class="px-3 py-2 rounded-xl bg-crimson text-white font-bold text-center">
+                8+ Brands • 1 App • 1 Ledger
+              </div>
+              <div class="px-3 py-2 rounded-xl bg-white/10 border border-white/15 font-bold text-center">
+                Fast Same-Day Dispatch Focus
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4-Metric KPI Strip (Open Sans ExtraBold 800) -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 bg-coolSlate border border-hairline rounded-2xl shadow-sm divide-y sm:divide-y-0 sm:divide-x divide-hairline overflow-hidden">
+        <div class="p-4 sm:p-5 bg-pureWhite">
+          <div class="font-sans font-extrabold text-2xl sm:text-3xl text-deepNavy">500+</div>
+          <div class="text-xs font-semibold text-mutedSlate mt-0.5">Active Dealers</div>
+        </div>
+        <div class="p-4 sm:p-5 bg-pureWhite">
+          <div class="font-sans font-extrabold text-2xl sm:text-3xl text-deepNavy">23+ Yrs</div>
+          <div class="text-xs font-semibold text-mutedSlate mt-0.5">Legacy Since <span class="font-serif font-bold text-crimson">Est. 2003</span></div>
+        </div>
+        <div class="p-4 sm:p-5 bg-pureWhite">
+          <div class="font-sans font-extrabold text-2xl sm:text-3xl text-crimson">8+</div>
+          <div class="text-xs font-semibold text-mutedSlate mt-0.5">Direct Brands</div>
+        </div>
+        <div class="p-4 sm:p-5 bg-pureWhite flex items-center justify-between gap-2">
+          <div>
+            <div class="font-sans font-extrabold text-2xl sm:text-3xl text-deepNavy">100%</div>
+            <div class="text-xs font-semibold text-mutedSlate mt-0.5">Genuine GST Billing</div>
+          </div>
+          <span class="hidden sm:inline-block font-bold text-[10px] text-crimson uppercase tracking-wider animate-bounce">Scroll ↓</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. ACT 2 — DEEP NAVY PIPELINE TRACK, FOUNDER'S VISION & BRAND MARQUEE -->
+  <!-- ===================================================================== -->
+  <section id="act2" class="relative bg-deepNavy text-white grid-navy">
+    <!-- Scroll-Linked Horizontal Dispatch Shuttle Track (5 Nodes — 01 Activates Crimson Red!) -->
+    <div id="act2TrackWrap" class="min-h-[150vh] relative">
+      <div class="sticky top-0 min-h-screen flex flex-col justify-center pt-[88px] pb-12 overflow-hidden">
+        <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="text-xs font-bold tracking-[0.2em] text-crimson uppercase bg-pureWhite px-3 py-1 rounded-full">Automated B2B Pipeline Telemetry</span>
+            <h2 class="mt-4 font-sans font-extrabold text-2xl sm:text-4xl lg:text-5xl tracking-tight text-white leading-tight">
+              FROM 1-CLICK APP ORDER TO FAST, TRACKED DISPATCH.
+            </h2>
+          </div>
+
+          <div class="relative pt-14 pb-8">
+            <div class="relative h-[5px] w-full bg-royalBlue/40 rounded-full">
+              <div id="act2Trail" class="absolute inset-y-0 left-0 bg-crimson shadow-[0_0_18px_rgba(230,0,0,0.85)] rounded-full" style="width: 8%;"></div>
+            </div>
+
+            <!-- Gliding Loaded Smart Shuttle -->
+            <div id="act2Shuttle" class="absolute top-1 left-0 -translate-x-1/2 will-change-transform" style="left: 8%;">
+              <svg width="132" height="58" viewBox="0 0 132 58" fill="none">
+                <rect x="20" y="4" width="92" height="28" rx="6" fill="#FFFFFF" stroke="#E60000" stroke-width="2"/>
+                <rect x="20" y="4" width="92" height="6" rx="2" fill="#E60000"/>
+                <text x="66" y="23" text-anchor="middle" fill="#0B1F4B" font-family="Open Sans" font-size="8" font-weight="800">YM DISPATCH</text>
+                <rect x="8" y="32" width="116" height="16" rx="5" fill="#1245A8" stroke="#FFFFFF" stroke-width="1.2"/>
+                <circle cx="28" cy="50" r="6" fill="#0B1F4B" stroke="#E60000" stroke-width="2"/>
+                <circle cx="104" cy="50" r="6" fill="#0B1F4B" stroke="#E60000" stroke-width="2"/>
+              </svg>
+            </div>
+
+            <!-- 5 Sequential Milestone Nodes (01 uses data-at="0" and identical active/inactive classes) -->
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 mt-6 text-[11px] font-bold">
+              <div class="act2-node p-3 rounded-xl border transition-colors bg-crimson border-crimson text-white" data-at="0">01 APP ORDER</div>
+              <div class="act2-node p-3 rounded-xl border transition-colors bg-royalBlue/20 border-white/15 text-white/60" data-at="0.24">02 LEDGER CHECK</div>
+              <div class="act2-node p-3 rounded-xl border transition-colors bg-royalBlue/20 border-white/15 text-white/60" data-at="0.48">03 TALLY BILL</div>
+              <div class="act2-node p-3 rounded-xl border transition-colors bg-royalBlue/20 border-white/15 text-white/60" data-at="0.72">04 QC SCAN</div>
+              <div class="act2-node p-3 rounded-xl border transition-colors bg-royalBlue/20 border-white/15 text-white/60 col-span-2 sm:col-span-1" data-at="0.90">05 FAST DISPATCH</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Us & Founder's Vision + 2003–2026 Evolution Journey -->
+    <div class="border-t border-white/15 py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start mb-14">
+          <div class="lg:col-span-5">
+            <span class="text-xs font-bold tracking-widest text-crimson uppercase bg-pureWhite px-2.5 py-1 rounded">About Us &amp; Founder's Vision</span>
+            <h3 class="mt-3 font-sans font-extrabold text-3xl sm:text-4xl text-white leading-tight">
+              From Humble Beginnings in <span class="font-serif text-crimson bg-pureWhite px-2 rounded">2003</span> to Modern Tech-Driven Distribution
+            </h3>
+            <div class="mt-5 inline-flex items-center gap-3 px-4 py-2.5 rounded-xl bg-royalBlue/30 border border-white/15">
+              <div class="w-10 h-10 rounded-lg bg-crimson text-white font-extrabold flex items-center justify-center text-sm">YB</div>
+              <div>
+                <div class="font-bold text-sm text-white">Yash Barlota</div>
+                <div class="text-[11px] text-white/75 uppercase tracking-wide">Proprietor • Yash Marketing, Ahilyanagar</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-4 text-sm sm:text-base text-white/85 leading-relaxed bg-royalBlue/20 border border-white/15 rounded-3xl p-6 sm:p-8">
+            <p>
+              "Hamari parent company ki shuruaat <strong class="text-white font-serif">2003</strong> mein ek simple soch ke saath hui thi: <strong class="text-white">'B2B business sirf maal bechna nahi, balki dealers ke saath bharose aur tarakki ka rishta banana hai.'</strong> Pichle 23+ saalon mein market badla aur brands badhe, lekin hamara bharosa aur goodwill hamesha mazboot raha."
+            </p>
+            <p>
+              "Aaj <strong class="text-white">Yash Barlota</strong> ke vision ke tehat, Yash Marketing ne 23+ saalon ke traditional anubhav ko modern technology aur disciplined systems ke saath jod diya hai. Hum samajhte hain ki ek retailer din-raat kitni mehnat karta hai — isiliye humne <strong class="text-white underline decoration-crimson decoration-2 underline-offset-4">Dedicated 24x7 Dealer Ordering App, 8+ Direct Brands ek hi ledger par, Easy Daily Collection System aur Tracked Replacement Support</strong> shuru kiya hai, taaki hamare har dealer ka kaam aasaan ho aur unka waqt bache."
+            </p>
+          </div>
+        </div>
+
+        <!-- 3 Evolution Milestone Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="p-6 rounded-2xl bg-royalBlue/20 border border-white/15 hover:border-crimson transition-colors">
+            <div class="font-serif font-bold text-sm text-crimson bg-pureWhite inline-block px-2 py-0.5 rounded mb-3">2003 — THE FOUNDATION</div>
+            <h4 class="font-bold text-xl text-white mb-2">Ethical Trading &amp; Deep Trust</h4>
+            <p class="text-xs sm:text-sm text-white/80 leading-relaxed">Parent company established in Ahilyanagar (Ahmednagar) with a clear commitment to transparent pricing and long-term partner relationships.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-royalBlue/20 border border-white/15 hover:border-crimson transition-colors">
+            <div class="text-xs font-bold text-white uppercase mb-3 tracking-wider">2021 — DIRECT BRAND ALLIANCES</div>
+            <h4 class="font-bold text-xl text-white mb-2">Direct Authorized Distribution</h4>
+            <p class="text-xs sm:text-sm text-white/80 leading-relaxed">Authorized partner for 8+ trusted brands: boAt, Portronics, JBL, Hikvision Storage, GoBoult, Velocity, Knockout, and Stuffcool.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-royalBlue/35 border-2 border-crimson">
+            <div class="text-xs font-bold text-white bg-crimson inline-block px-2 py-0.5 rounded uppercase mb-3">PRESENT — TECH-DRIVEN DISTRIBUTION</div>
+            <h4 class="font-bold text-xl text-white mb-2">System-Driven B2B Operations</h4>
+            <p class="text-xs sm:text-sm text-white/85 leading-relaxed">24x7 Dealer Ordering App, Barcode &amp; Photo-Proof Packing, Dedicated Replacement Desk, and Self-Service Wholesale Showroom.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RUNNING BRAND LOGOS MARQUEE STRIP (STRICTLY THE 8 OFFICIAL PARTNER LOGOS ONLY) -->
+    <div class="border-t border-white/15 py-7 overflow-hidden bg-[#08173A]">
+      <div id="brandMarqueeTrack" class="animate-marquee items-center gap-5"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. ACT 3 — SPLIT CLAMSHELL SECURITY VAULT -> B.E.S.T. 4 CORE PILLARS  -->
+  <!-- ===================================================================== -->
+  <section id="act3" class="relative bg-pureWhite grid-light min-h-[195vh] lg:h-[185vh]">
+    <div class="sticky top-0 min-h-[100svh] lg:h-screen w-full flex items-center justify-center pt-[88px] pb-12 lg:py-10 lg:pt-[86px] overflow-x-clip">
+
+      <!-- Editorial White Interior Revealed Behind Vault Doors -->
+      <div class="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-6 sm:mb-8">
+          <span class="text-xs font-bold tracking-[0.2em] text-crimson uppercase">Our Foundation</span>
+          <h2 class="mt-2 font-sans font-extrabold text-3xl sm:text-5xl tracking-tight text-deepNavy">
+            The <span class="text-crimson">B.E.S.T.</span> 4 Core Pillars of Our Business
+          </h2>
+          <p class="mt-2 text-xs sm:text-sm text-mutedSlate">
+            Hamara poora vyapar in 4 mazboot stambhon (B.E.S.T. Pillars) par tika hai, jo hamari kaam karne ki pehchaan hain.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          <!-- B — Brands -->
+          <div class="p-5 sm:p-6 rounded-2xl bg-coolSlate border border-hairline border-t-4 border-t-crimson flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                  <span class="w-11 h-11 rounded-xl bg-crimson text-white font-extrabold text-2xl flex items-center justify-center shadow-md">B</span>
+                  <div>
+                    <div class="font-extrabold text-lg text-deepNavy leading-none">Brands</div>
+                    <div class="text-[10px] text-crimson font-bold mt-0.5 uppercase">Pillar 01</div>
+                  </div>
+                </div>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-deepNavy text-white">8+ Direct</span>
+              </div>
+              <p class="text-xs sm:text-sm text-charcoal leading-relaxed">Hum 100% genuine GST stock mein 8+ direct authorized brands (boAt, Portronics, JBL, Hikvision Memory Cards &amp; USB Pendrives, GoBoult, Velocity, Knockout, Stuffcool) supply karte hain — fast-moving mobile accessories ek hi chhat ke neeche.</p>
+            </div>
+          </div>
+
+          <!-- E — Employees -->
+          <div class="p-5 sm:p-6 rounded-2xl bg-coolSlate border border-hairline border-t-4 border-t-royalBlue flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                  <span class="w-11 h-11 rounded-xl bg-deepNavy text-white font-extrabold text-2xl flex items-center justify-center shadow-md">E</span>
+                  <div>
+                    <div class="font-extrabold text-lg text-deepNavy leading-none">Employees</div>
+                    <div class="text-[10px] text-royalBlue font-bold mt-0.5 uppercase">Pillar 02</div>
+                  </div>
+                </div>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-royalBlue text-white">Dedicated Desks</span>
+              </div>
+              <p class="text-xs sm:text-sm text-charcoal leading-relaxed">Hamari trained aur dedicated team hamari asli taqat hai. Sales, Accounts, Billing, Packing aur Replacement ke liye alag-alag desks hain taaki har dealer ko sahi aur zimmedar support mile.</p>
+            </div>
+          </div>
+
+          <!-- S — System -->
+          <div class="p-5 sm:p-6 rounded-2xl bg-coolSlate border border-hairline border-t-4 border-t-crimson flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                  <span class="w-11 h-11 rounded-xl bg-crimson text-white font-extrabold text-2xl flex items-center justify-center shadow-md">S</span>
+                  <div>
+                    <div class="font-extrabold text-lg text-deepNavy leading-none">System</div>
+                    <div class="text-[10px] text-crimson font-bold mt-0.5 uppercase">Pillar 03</div>
+                  </div>
+                </div>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-deepNavy text-white">Barcode &amp; Photo QC</span>
+              </div>
+              <p class="text-xs sm:text-sm text-charcoal leading-relaxed">Insaanon se bhool-chook ho sakti hai, par disciplined system accuracy badhata hai. Stock inward, Tally billing, barcode QC scan aur packing photo verification sab software-tracked chalta hai.</p>
+            </div>
+          </div>
+
+          <!-- T — Traders -->
+          <div class="p-5 sm:p-6 rounded-2xl bg-coolSlate border border-hairline border-t-4 border-t-royalBlue flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                  <span class="w-11 h-11 rounded-xl bg-deepNavy text-white font-extrabold text-2xl flex items-center justify-center shadow-md">T</span>
+                  <div>
+                    <div class="font-extrabold text-lg text-deepNavy leading-none">Traders</div>
+                    <div class="text-[10px] text-royalBlue font-bold mt-0.5 uppercase">Pillar 04</div>
+                  </div>
+                </div>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-crimson text-white">500+ Partners</span>
+              </div>
+              <p class="text-xs sm:text-sm text-charcoal leading-relaxed">Hamare 500+ active dealers hamare business partners hain. Unki suvidha ke liye hum transparent wholesale rates, Easy Daily Collection System aur tracked replacement support dete hain.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Clipped Overlay Container for Deep Navy Vault Doors + Crimson Seal -->
+      <div class="absolute inset-0 overflow-hidden pointer-events-none z-20">
+        <div id="vaultDoorL" class="absolute inset-y-0 left-0 w-1/2 vault-door border-r border-white/20 flex items-center justify-end pr-6 sm:pr-14 shadow-2xl">
+          <div class="text-right">
+            <div class="text-[10px] sm:text-xs font-bold tracking-[0.22em] text-white/75 uppercase">4 Core Pillars</div>
+            <div class="font-sans font-extrabold text-4xl sm:text-7xl text-white tracking-wider mt-1">B <span class="text-crimson">•</span> E</div>
+            <div class="text-[10px] sm:text-xs font-bold tracking-[0.22em] text-white/80 mt-2 uppercase">Brands • Employees</div>
+          </div>
+        </div>
+        <div id="vaultDoorR" class="absolute inset-y-0 right-0 w-1/2 vault-door border-l border-white/20 flex items-center justify-start pl-6 sm:pl-14 shadow-2xl">
+          <div class="text-left">
+            <div class="text-[10px] sm:text-xs font-bold tracking-[0.22em] text-white/75 uppercase">Yash Marketing</div>
+            <div class="font-sans font-extrabold text-4xl sm:text-7xl text-white tracking-wider mt-1">S <span class="text-crimson">•</span> T</div>
+            <div class="text-[10px] sm:text-xs font-bold tracking-[0.22em] text-white/80 mt-2 uppercase">System • Traders</div>
+          </div>
+        </div>
+        <div id="vaultSeal" class="absolute inset-y-0 left-1/2 -translate-x-1/2 w-9 sm:w-11 z-30 bg-crimson flex items-center justify-center shadow-xl">
+          <span class="text-[10px] font-extrabold tracking-[0.22em] text-white whitespace-nowrap -rotate-90 uppercase">
+            YM • B.E.S.T. FOUNDATION
+          </span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. WHY CHOOSE US — MODERN TECH & FINANCIAL SUPPORT (4 CARDS)          -->
+  <!-- ===================================================================== -->
+  <section id="whyChooseUs" class="py-20 bg-coolSlate border-y border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-bold tracking-widest text-crimson uppercase">Why Choose Us</span>
+        <h2 class="mt-2 font-sans font-extrabold text-3xl sm:text-5xl text-deepNavy">Modern Tech &amp; Financial Support</h2>
+        <p class="mt-2 text-sm sm:text-base text-mutedSlate">Practical suvidhayein jo retailer ka waqt bachayein aur rozana ka business aasaan banayein.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="p-7 rounded-3xl bg-pureWhite border border-hairline hover:border-royalBlue transition-colors shadow-sm">
+          <div class="text-xs font-extrabold text-crimson uppercase mb-2">01 • 24x7 Mobile Ordering</div>
+          <h3 class="font-bold text-xl text-deepNavy mb-2">Dedicated Dealer Ordering App</h3>
+          <p class="text-sm text-mutedSlate leading-relaxed">Ab salesman ka intezaar karne ya phone par lamba order likhwane ki zaroorat nahi! Hamare Ordering App par 24x7 live stock dekhein, transparent wholesale rates check karein aur 1 click mein order place karein.</p>
+        </div>
+
+        <div class="p-7 rounded-3xl bg-pureWhite border border-hairline hover:border-royalBlue transition-colors shadow-sm">
+          <div class="text-xs font-extrabold text-crimson uppercase mb-2">02 • Aasaan Payment</div>
+          <h3 class="font-bold text-xl text-deepNavy mb-2">Daily Collection System (Aasaan Payment)</h3>
+          <p class="text-sm text-mutedSlate leading-relaxed">Ek saath bada cheque ya bulk payment dene ka pressure kam karein! Rozana chhote installments mein payment dekar apna ledger clear rakhein aur bina stress ke dukaan mein fresh stock rotate karte rahein.</p>
+        </div>
+
+        <div class="p-7 rounded-3xl bg-pureWhite border border-hairline hover:border-royalBlue transition-colors shadow-sm">
+          <div class="text-xs font-extrabold text-crimson uppercase mb-2">03 • Tracked Warranty Desk</div>
+          <h3 class="font-bold text-xl text-deepNavy mb-2">Dedicated Replacement Support</h3>
+          <p class="text-sm text-mutedSlate leading-relaxed">Warranty claims aur replacements ke liye alag counter aur digital ticket tracking. Har claim ka live status transparent tareeke se track hota hai taaki dealer ko baar-baar follow-up na karna pade.</p>
+        </div>
+
+        <div class="p-7 rounded-3xl bg-deepNavy text-white border border-royalBlue shadow-md">
+          <div class="text-xs font-extrabold text-crimson bg-pureWhite inline-block px-2 py-0.5 rounded uppercase mb-3">04 • All Under One Roof</div>
+          <h3 class="font-bold text-xl text-white mb-2">8+ Direct Brands, 1 App &amp; 1 Ledger</h3>
+          <p class="text-sm text-white/85 leading-relaxed">8 alag distributors, 8 alag bills aur 8 accounts manage karne ki zaroorat nahi! boAt, Portronics, JBL, Hikvision Storage, GoBoult, Velocity, Knockout aur Stuffcool — sab 100% genuine GST billing aur official brand warranty ke saath ek hi jagah.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. ACT 4 — SMART RETAIL SHELF AUTO-REFILL & SHOP READINESS SIMULATOR  -->
+  <!-- ===================================================================== -->
+  <section id="act4" class="relative bg-deepNavy text-white grid-navy min-h-[320vh]">
+    <div class="sticky top-0 min-h-[100svh] lg:h-screen flex flex-col justify-between pt-[84px] sm:pt-[90px] pb-5 overflow-x-clip lg:overflow-y-auto no-scrollbar">
+      <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 flex-1 flex flex-col justify-between gap-3">
+
+        <!-- Top Header & Interactive Controls -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-3 pb-3 border-b border-white/15">
+          <div class="min-w-0">
+            <span class="text-[10px] sm:text-xs font-extrabold tracking-widest text-crimson bg-pureWhite px-2.5 py-0.5 rounded uppercase">Smart Retail Shelf Auto-Refill</span>
+            <h2 class="font-sans font-extrabold text-2xl sm:text-3xl lg:text-4xl text-white leading-tight mt-1.5">
+              Khali Shelves Se Full Multi-Brand Counter Tak
+            </h2>
+            <p class="text-xs sm:text-sm text-white/80 mt-0.5">
+              Scroll ya click karein aur dekhein kaise 8+ direct brands ek hi supply partner se aapki dukaan ke shelves fill karte hain.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <button id="autoFillShopBtn" type="button" class="px-3.5 py-2 rounded-xl bg-crimson hover:bg-crimsonHover text-white font-bold text-xs shadow-sm transition-colors">
+              ▶ Auto-Fill Shop Demo
+            </button>
+            <button id="resetShopBtn" type="button" class="px-3.5 py-2 rounded-xl bg-royalBlue/35 border border-white/25 hover:border-white text-white font-bold text-xs transition-colors">
+              ↺ Reset Empty
+            </button>
+          </div>
+        </div>
+
+        <!-- Main 12-Column Split: Left 8 Cols (8 Retail Shelves) + Right 4 Cols (Shop Readiness Dashboard) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-stretch flex-1 min-w-0">
+
+          <!-- LEFT 8 COLUMNS: Illuminated Retail Mobile Shop Display Wall -->
+          <div class="lg:col-span-8 rounded-3xl bg-[#08173A] border border-royalBlue/50 p-3.5 sm:p-4 flex flex-col justify-between gap-3 min-w-0">
+            <!-- Top Yash Marketing Supply Rail with Flat Pure White YM Wordmark -->
+            <div class="relative rounded-2xl bg-deepNavy border border-royalBlue/50 px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2 overflow-hidden">
+              <div class="ym-wordmark-card px-2.5 py-1 relative z-10">
+                <span class="ym-logo-slot" data-size="sm"></span>
+              </div>
+              <span class="relative z-10 text-[10px] sm:text-xs font-extrabold text-white bg-crimson px-2.5 py-1 rounded-lg">SINGLE-LEDGER RESTOCK BEAM</span>
+              <div class="absolute bottom-0 left-0 right-0 h-[3px] bg-royalBlue/40">
+                <div id="supplyRailBeam" class="h-full bg-crimson shadow-[0_0_12px_rgba(230,0,0,0.9)] transition-all duration-300" style="width: 0%;"></div>
+              </div>
+            </div>
+
+            <!-- Shop Status Strip -->
+            <div class="px-3.5 py-2 rounded-xl bg-royalBlue/20 border border-white/15 text-[11px] flex flex-wrap items-center justify-between gap-2">
+              <span id="shopStatusMsg" class="text-white/80 font-semibold">Khali Shelves = Walk-in Customers Ko Complete Variety Nahi Milti</span>
+              <span id="shopStatusBadge" class="px-2 py-0.5 rounded bg-deepNavy text-white/80 font-bold">0 / 8 BRANDS STOCKED</span>
+            </div>
+
+            <!-- 8 Realistic Retail Display Shelves -->
+            <div id="retailShelvesGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 flex-1"></div>
+
+            <!-- 8 Clickable Brand Pill Buttons -->
+            <div id="shelfStepPills" class="flex flex-wrap items-center gap-1.5 pt-1"></div>
+          </div>
+
+          <!-- RIGHT 4 COLUMNS: Shop Readiness & Growth Dashboard -->
+          <div class="lg:col-span-4 rounded-3xl bg-[#08173A] border border-royalBlue/50 p-4 sm:p-5 flex flex-col justify-between gap-3 min-w-0">
+            <div>
+              <div class="flex items-center justify-between text-[10px] font-bold text-white/80 mb-2">
+                <span class="uppercase tracking-wider">Shop Readiness Dashboard</span>
+                <span id="gaugePctBadge" class="text-crimson bg-pureWhite px-2 py-0.5 rounded font-extrabold">0% SHELF FILL</span>
+              </div>
+
+              <!-- Animated SVG Semi-Circular SHELF FILL GAUGE -->
+              <div class="relative flex flex-col items-center justify-center py-1">
+                <svg viewBox="0 0 220 126" class="w-full max-w-[215px] h-auto" fill="none">
+                  <path d="M 22 108 A 88 88 0 0 1 198 108" stroke="#1245A8" stroke-opacity="0.35" stroke-width="14" stroke-linecap="round"/>
+                  <path id="profitGaugeArc" d="M 22 108 A 88 88 0 0 1 198 108" stroke="#1245A8" stroke-width="14" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="276.5" style="transition: stroke-dashoffset 0.35s ease, stroke 0.35s ease;"/>
+                  <text x="110" y="72" text-anchor="middle" fill="#CBD5E1" font-family="Open Sans" font-size="9" font-weight="700">SHELF FILL GAUGE</text>
+                  <text id="gaugeCenterText" x="110" y="102" text-anchor="middle" fill="#FFFFFF" font-family="Open Sans" font-size="26" font-weight="800">0%</text>
+                </svg>
+                <div class="mt-1 px-2.5 py-0.5 rounded-full bg-royalBlue/35 border border-white/20 font-mono text-[9px] font-bold text-white/90 tracking-wider uppercase">
+                  Illustrative Example
+                </div>
+              </div>
+
+              <!-- Live Smoothly Updating Shop Readiness Metrics -->
+              <div class="space-y-2 mt-3 text-xs">
+                <div class="p-2.5 rounded-xl bg-deepNavy border border-white/10 flex items-center justify-between gap-2">
+                  <span class="text-white/70 text-[10px] font-bold uppercase">Brands Stocked</span>
+                  <span id="metricShelves" class="text-white font-extrabold">0 / 8</span>
+                </div>
+                <div class="p-2.5 rounded-xl bg-deepNavy border border-white/10 flex items-center justify-between gap-2">
+                  <span class="text-white/70 text-[10px] font-bold uppercase">Fast-Moving Categories</span>
+                  <span id="metricCategories" class="text-white font-extrabold">0 / 8 Active</span>
+                </div>
+                <div class="p-2.5 rounded-xl bg-deepNavy border border-white/10 flex items-center justify-between gap-2">
+                  <span class="text-white/70 text-[10px] font-bold uppercase">Illustrative Turnover</span>
+                  <span id="metricSales" class="text-crimson bg-pureWhite px-2 py-0.5 rounded font-extrabold">₹85,000 / mo</span>
+                </div>
+                <div class="p-2.5 rounded-xl bg-deepNavy border border-white/10 flex items-center justify-between gap-2">
+                  <span class="text-white/70 text-[10px] font-bold uppercase">Supply Model</span>
+                  <span class="text-white font-extrabold">1 App • 1 Ledger</span>
+                </div>
+              </div>
+              <p class="mt-2 text-[10px] text-white/60 leading-snug">
+                *Turnover figures shown are illustrative examples only and vary by shop location, footfall, and product mix.
+              </p>
+            </div>
+
+            <a href="#partner" data-preset="New Dealer & Ordering App Access" class="preset-cta block w-full py-3 rounded-xl bg-crimson hover:bg-crimsonHover text-white text-center font-bold text-xs sm:text-sm shadow-lg transition-colors">
+              Apni Dukaan Ki Shelves Bharein — Become a Dealer →
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. DEALER ONBOARDING (3 SIMPLE STEPS) + SELF-SERVICE SHOWROOM         -->
+  <!-- ===================================================================== -->
+  <section id="showroom" class="py-20 sm:py-28 bg-pureWhite border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+
+        <!-- Left 6 Columns: Start Ordering in 3 Simple Steps -->
+        <div class="lg:col-span-6 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold tracking-widest text-crimson uppercase">Simple Dealer Onboarding</span>
+            <h2 class="mt-2 font-sans font-extrabold text-3xl sm:text-4xl text-deepNavy leading-tight">
+              Start Ordering in 3 Simple Steps
+            </h2>
+            <p class="mt-2 text-sm text-mutedSlate">
+              Naye dealers ke liye seedha aur transparent onboarding process — bina kisi lambi paperwork ke.
+            </p>
+
+            <div class="mt-6 space-y-4">
+              <div class="p-5 rounded-2xl bg-coolSlate border border-hairline flex items-start gap-4">
+                <span class="w-10 h-10 rounded-xl bg-crimson text-white font-extrabold text-sm flex items-center justify-center shrink-0">01</span>
+                <div>
+                  <h3 class="font-bold text-base text-deepNavy">Share Shop &amp; KYC on WhatsApp</h3>
+                  <p class="text-xs sm:text-sm text-mutedSlate mt-1">Apni dukaan ka naam, city/area aur basic KYC details hamare official WhatsApp number (+91 83788 11922) par bhejein.</p>
+                </div>
+              </div>
+
+              <div class="p-5 rounded-2xl bg-coolSlate border border-hairline flex items-start gap-4">
+                <span class="w-10 h-10 rounded-xl bg-deepNavy text-white font-extrabold text-sm flex items-center justify-center shrink-0">02</span>
+                <div>
+                  <h3 class="font-bold text-base text-deepNavy">Dealer App Login Activation</h3>
+                  <p class="text-xs sm:text-sm text-mutedSlate mt-1">Verification ke baad aapka dedicated Dealer Ordering App login activate kar diya jaata hai — live stock aur wholesale rates ke saath.</p>
+                </div>
+              </div>
+
+              <div class="p-5 rounded-2xl bg-coolSlate border border-hairline flex items-start gap-4">
+                <span class="w-10 h-10 rounded-xl bg-royalBlue text-white font-extrabold text-sm flex items-center justify-center shrink-0">03</span>
+                <div>
+                  <h3 class="font-bold text-base text-deepNavy">Order 8+ Brands on 1 Ledger</h3>
+                  <p class="text-xs sm:text-sm text-mutedSlate mt-1">App se 24x7 order place karein ya Wadiya Park showroom visit karein — ek hi GST invoice aur Easy Daily Collection ledger par.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 6 Columns: Wadiya Park Self-Service Wholesale Showroom Spotlight -->
+        <div class="lg:col-span-6 rounded-3xl bg-gradient-to-br from-deepNavy via-[#0E2B6B] to-royalBlue text-white p-6 sm:p-8 flex flex-col justify-between shadow-xl border border-royalBlue/50">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full bg-crimson text-white font-bold text-[10px] tracking-wider uppercase">Supermarket-Style Wholesale</span>
+              <span class="font-mono text-[11px] text-white/80">WADIYA PARK • MALIWADA</span>
+            </div>
+
+            <h3 class="font-sans font-extrabold text-2xl sm:text-3xl text-white leading-tight">
+              Wadiya Park Self-Service Wholesale Showroom
+            </h3>
+            <p class="mt-3 text-sm text-white/85 leading-relaxed">
+              Crowded wholesale counter par khade rehne ki zaroorat nahi! Hamare <strong class="text-white">Shop No. 71, M.R. Trade Centre (Wadiya Park), Maliwada, Ahilyanagar</strong> showroom par dealers khud walk-in karke 8+ brands ke products open display racks par haath mein dekh kar, compare karke aaram se pick kar sakte hain.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-6">
+              <div class="p-4 rounded-2xl bg-white/10 border border-white/15">
+                <div class="text-xs font-extrabold text-white">Hands-On Product Inspection</div>
+                <div class="text-xs text-white/75 mt-1">Audio, chargers, cables, memory cards &amp; accessories khud dekh kar select karein.</div>
+              </div>
+              <div class="p-4 rounded-2xl bg-white/10 border border-white/15">
+                <div class="text-xs font-extrabold text-white">Comfort &amp; Fast Billing</div>
+                <div class="text-xs text-white/75 mt-1">Organized brand aisles aur dedicated GST billing &amp; barcode QC packing desk.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-white/15 flex flex-wrap items-center justify-between gap-3">
+            <div class="text-xs text-white/80">
+              <div class="font-bold text-white">Shop No. 71, M.R. Trade Centre, Wadiya Park</div>
+              <div>Maliwada, Ahilyanagar (Ahmednagar), MH 414001</div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=M.R.+Trade+Centre,+Wadiya+Park,+Maliwada,+Ahmednagar,+Maharashtra+414001" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-pureWhite text-deepNavy hover:bg-crimson hover:text-white font-bold text-xs transition-colors">
+              Get Directions →
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 8. YASH MARKETING LIVE APPS SUITE (4-TAB INTERACTIVE PREVIEW)         -->
+  <!-- ===================================================================== -->
+  <section id="liveApps" class="py-20 sm:py-28 bg-deepNavy text-white grid-navy">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Clear Interactive App Preview Banner -->
+      <div class="mb-8 p-4 rounded-2xl bg-royalBlue/25 border border-crimson flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="px-2.5 py-1 rounded-lg bg-crimson text-white font-bold text-[10px] tracking-wider uppercase">Interactive App Preview</span>
+          <p class="text-xs sm:text-sm text-white/90">Experience all 4 Yash Marketing B2B apps right here. Live dealer &amp; staff portals are access-protected.</p>
+        </div>
+        <a id="masterPortalHeaderLink" href="https://yash-marketing-master-app.vercel.app" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-xl bg-pureWhite text-deepNavy hover:bg-crimson hover:text-white font-bold text-xs transition-colors">
+          Open Master Portal ↗
+        </a>
+      </div>
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="text-xs font-bold tracking-widest text-crimson bg-pureWhite px-2.5 py-0.5 rounded uppercase">Yash Marketing Live Apps Suite</span>
+          <h2 class="mt-3 font-sans font-extrabold text-3xl sm:text-5xl text-white">Experience Our 4 B2B Apps</h2>
+        </div>
+
+        <!-- 4-Tab App Switcher -->
+        <div id="appTabBar" class="flex flex-wrap gap-2">
+          <button type="button" data-apptab="dealer" class="app-tab-btn px-4 py-2.5 rounded-xl bg-crimson text-white font-bold text-xs">01 Dealer App</button>
+          <button type="button" data-apptab="orders" class="app-tab-btn px-4 py-2.5 rounded-xl bg-royalBlue/25 border border-white/20 text-white/85 hover:border-white font-bold text-xs">02 Order App (Orders OS)</button>
+          <button type="button" data-apptab="replacement" class="app-tab-btn px-4 py-2.5 rounded-xl bg-royalBlue/25 border border-white/20 text-white/85 hover:border-white font-bold text-xs">03 Replacement App</button>
+          <button type="button" data-apptab="market" class="app-tab-btn px-4 py-2.5 rounded-xl bg-royalBlue/25 border border-white/20 text-white/85 hover:border-white font-bold text-xs">04 Market App</button>
+        </div>
+      </div>
+
+      <!-- TAB 1: 01 DEALER APP (Interactive Preview — 8 Brands, Single-Invoice, NO Slab Discount) -->
+      <div id="appPanel-dealer" class="app-panel rounded-3xl bg-pureWhite text-charcoal border border-royalBlue/40 overflow-hidden shadow-2xl">
+        <div class="bg-[#08173A] text-white px-5 py-3.5 flex flex-wrap items-center justify-between gap-2 border-b border-royalBlue/40">
+          <div class="text-xs font-bold text-white/85">DEALER APP // 24x7 LIVE WHOLESALE ORDERING &amp; SINGLE-INVOICE PREVIEW</div>
+          <a id="dealerPortalBtn" href="https://yash-marketing-master-app.vercel.app" target="_blank" rel="noopener noreferrer" class="text-[11px] font-extrabold text-white bg-crimson hover:bg-crimsonHover px-3 py-1 rounded-lg transition-colors">
+            Open Portal / Request Live Access ↗
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-8 p-5 sm:p-6 border-b lg:border-b-0 lg:border-r border-hairline min-w-0">
+            <div id="brandFilterBar" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-4 mb-4 border-b border-hairline"></div>
+            <div id="skuCatalogGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+          </div>
+
+          <div class="lg:col-span-4 p-5 sm:p-6 bg-coolSlate flex flex-col justify-between min-w-0">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <h3 class="font-extrabold text-lg text-deepNavy">Single-Invoice Cart</h3>
+                <span id="cartPackCount" class="text-xs font-bold px-2.5 py-1 rounded-full bg-deepNavy text-white">0 Packs</span>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-pureWhite border border-hairline mb-5 space-y-2">
+                <div class="flex items-center justify-between text-xs">
+                  <span class="font-bold text-mutedSlate uppercase">Brands Combined</span>
+                  <span id="cartBrandCount" class="font-extrabold text-deepNavy">0 Brands on 1 GST Bill</span>
+                </div>
+                <div class="text-[11px] text-mutedSlate leading-snug">
+                  All selected brands are billed together on one clean GST invoice with official company warranty.
+                </div>
+              </div>
+
+              <div class="space-y-3 text-sm border-t border-hairline pt-4">
+                <div class="flex justify-between text-base font-extrabold text-deepNavy">
+                  <span>Estimated Wholesale Total</span>
+                  <span id="cartTotal" class="text-lg text-crimson">₹0</span>
+                </div>
+                <div class="p-3.5 rounded-xl bg-deepNavy text-white flex items-center justify-between gap-2">
+                  <span class="text-[11px] font-bold text-white/80">EASY DAILY COLLECTION (30-DAY EST.)</span>
+                  <span id="cartDailyPay" class="text-sm font-extrabold text-white shrink-0">₹0 / day</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-hairline">
+              <button id="placeDemoOrderBtn" type="button" class="w-full py-3.5 rounded-xl bg-crimson hover:bg-crimsonHover text-white font-bold text-sm shadow-lg transition-colors">
+                Preview Order &amp; Send on WhatsApp →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: 02 ORDER APP (ORDERS OS — 9-STAGE LIVE PIPELINE + TICKING SLA TIMER) -->
+      <div id="appPanel-orders" class="app-panel hidden rounded-3xl bg-[#08173A] border border-royalBlue/50 p-6 sm:p-8 shadow-2xl">
+        <div class="flex flex-wrap items-center justify-between gap-4 pb-5 mb-6 border-b border-white/15">
+          <div>
+            <span class="text-xs font-bold text-crimson bg-pureWhite px-2 py-0.5 rounded uppercase">Orders OS // 9-Stage Live Pipeline Preview</span>
+            <h3 class="font-extrabold text-2xl text-white mt-2">Real-Time Order Tracking</h3>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1.5 rounded-lg bg-deepNavy border border-crimson text-xs font-bold text-white">DISPATCH SLA TIMER: <span id="slaCountdown" class="font-mono text-crimson bg-pureWhite px-1.5 py-0.5 rounded ml-1 font-extrabold">42:18</span></span>
+            <button type="button" data-ord="YM-ORD-8821" class="ord-chip px-3 py-1.5 rounded-lg bg-crimson text-white font-bold text-xs">YM-ORD-8821</button>
+            <button type="button" data-ord="YM-ORD-8824" class="ord-chip px-3 py-1.5 rounded-lg bg-deepNavy border border-white/25 text-white font-bold text-xs">YM-ORD-8824</button>
+            <button type="button" data-ord="YM-ORD-8829" class="ord-chip px-3 py-1.5 rounded-lg bg-deepNavy border border-white/25 text-white font-bold text-xs">YM-ORD-8829</button>
+            <a id="orderPortalBtn" href="https://yash-marketing-master-app.vercel.app" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-pureWhite text-deepNavy hover:bg-crimson hover:text-white font-bold text-xs transition-colors">
+              Open Portal ↗
+            </a>
+          </div>
+        </div>
+        <div id="ordersOsContent"></div>
+      </div>
+
+      <!-- TAB 3: 03 REPLACEMENT APP PREVIEW (5-STAGE TICKET TRACKER) -->
+      <div id="appPanel-replacement" class="app-panel hidden rounded-3xl bg-[#08173A] border border-royalBlue/50 p-6 sm:p-8 shadow-2xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5 space-y-4">
+            <span class="text-xs font-bold text-crimson bg-pureWhite px-2 py-0.5 rounded uppercase">Replacement App // Dedicated Desk Preview</span>
+            <h3 class="font-extrabold text-2xl text-white">Live Replacement Ticket Tracker</h3>
+            <p class="text-sm text-white/80">Enter or tap a sample Replacement Ticket ID to inspect counter verification and dispatch status.</p>
+            <form id="repLookupForm" class="flex gap-2">
+              <input id="repInput" type="text" placeholder="e.g. YM-REP-4082" class="flex-1 min-w-0 px-4 py-2.5 rounded-xl bg-deepNavy border border-white/25 text-white font-mono font-bold text-xs focus:outline-none focus:border-crimson uppercase" />
+              <button type="submit" class="px-4 py-2.5 rounded-xl bg-crimson hover:bg-crimsonHover text-white font-bold text-xs shrink-0">Track</button>
+            </form>
+            <div id="repError" class="hidden text-xs font-bold text-white bg-crimson/80 px-3 py-2 rounded-lg">Ticket not found. Try YM-REP-4082, YM-REP-4119, or YM-REP-4205.</div>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" data-ticket="YM-REP-4082" class="rep-chip px-3 py-1.5 rounded-lg bg-crimson text-white font-bold text-xs">YM-REP-4082</button>
+              <button type="button" data-ticket="YM-REP-4119" class="rep-chip px-3 py-1.5 rounded-lg bg-deepNavy border border-white/25 text-white font-bold text-xs">YM-REP-4119</button>
+              <button type="button" data-ticket="YM-REP-4205" class="rep-chip px-3 py-1.5 rounded-lg bg-deepNavy border border-white/25 text-white font-bold text-xs">YM-REP-4205</button>
+            </div>
+            <div class="pt-2">
+              <a id="replacementPortalBtn" href="https://yash-marketing-master-app.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-pureWhite text-deepNavy hover:bg-crimson hover:text-white font-bold text-xs transition-colors">
+                Open Portal / Request Live Access ↗
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-7 bg-deepNavy border border-white/15 rounded-2xl p-5 sm:p-6 space-y-5">
+            <div class="flex flex-wrap items-start justify-between gap-3 pb-4 border-b border-white/15">
+              <div>
+                <div id="repTicketId" class="font-mono text-xs font-extrabold text-crimson bg-pureWhite inline-block px-2 py-0.5 rounded">YM-REP-4082</div>
+                <div id="repItemName" class="font-bold text-lg text-white mt-1.5">boAt Airdopes 161</div>
+                <div id="repDealerMeta" class="text-xs text-white/75 mt-1"></div>
+              </div>
+              <span id="repStatusPill" class="text-[11px] font-bold px-3 py-1 rounded-full bg-crimson text-white"></span>
+            </div>
+            <div id="repStagesGrid" class="grid grid-cols-2 sm:grid-cols-5 gap-2.5"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: 04 MARKET APP PREVIEW (FIELD VISIT & 50M GEOFENCE) -->
+      <div id="appPanel-market" class="app-panel hidden rounded-3xl bg-[#08173A] border border-royalBlue/50 p-6 sm:p-8 shadow-2xl">
+        <div class="flex flex-wrap items-center justify-between gap-4 pb-5 mb-6 border-b border-white/15">
+          <div>
+            <span class="text-xs font-bold text-crimson bg-pureWhite px-2 py-0.5 rounded uppercase">Market App // Field Visit Preview</span>
+            <h3 class="font-extrabold text-2xl text-white mt-2">50m Dealer Geofencing &amp; Daily Collection Logs</h3>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-3 py-1.5 rounded-lg bg-deepNavy border border-crimson text-xs font-bold text-white">AHILYANAGAR DISTRICT ROUTES</span>
+            <a id="marketPortalBtn" href="https://yash-marketing-master-app.vercel.app" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-pureWhite text-deepNavy hover:bg-crimson hover:text-white font-bold text-xs transition-colors">
+              Open Portal ↗
+            </a>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="p-5 rounded-2xl bg-deepNavy border border-white/15">
+            <div class="font-mono text-[10px] text-white/75 font-bold uppercase mb-1">Geofence Lock • 50m Radius</div>
+            <div class="font-bold text-lg text-white">Shree Mobile Shopee</div>
+            <div class="text-xs text-white/75 mt-1">Sangamner Route • Verified Punch-In: 10:14 AM</div>
+            <div class="mt-3 pt-3 border-t border-white/15 text-xs flex justify-between">
+              <span class="text-white/75">Daily Collection</span><span class="text-white font-bold">₹8,500 Logged ✓</span>
+            </div>
+          </div>
+          <div class="p-5 rounded-2xl bg-deepNavy border border-white/15">
+            <div class="font-mono text-[10px] text-white/75 font-bold uppercase mb-1">Geofence Lock • 50m Radius</div>
+            <div class="font-bold text-lg text-white">Balaji Telecom Hub</div>
+            <div class="text-xs text-white/75 mt-1">Shrirampur Route • Verified Punch-In: 11:42 AM</div>
+            <div class="mt-3 pt-3 border-t border-white/15 text-xs flex justify-between">
+              <span class="text-white/75">Daily Collection</span><span class="text-white font-bold">₹12,000 Logged ✓</span>
+            </div>
+          </div>
+          <div class="p-5 rounded-2xl bg-deepNavy border-2 border-crimson">
+            <div class="font-mono text-[10px] text-white bg-crimson inline-block px-2 py-0.5 rounded font-bold uppercase mb-1">Live GPS Telemetry</div>
+            <div class="font-bold text-lg text-white">Samarth Mobiles</div>
+            <div class="text-xs text-white/75 mt-1">Ahilyanagar City • Active Counter Visit</div>
+            <div class="mt-3 pt-3 border-t border-white/15 text-xs flex justify-between">
+              <span class="text-white/75">Order Punched</span><span class="text-white font-extrabold">₹42,500 (1 GST Bill)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 9. LIVE PROOF, VIDEOS & OFFICE GALLERY                                -->
+  <!-- ===================================================================== -->
+  <section id="videosOffice" class="py-20 sm:py-28 bg-pureWhite border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-bold tracking-widest text-crimson uppercase">Live Proof, Videos &amp; Office</span>
+        <h2 class="mt-2 font-sans font-extrabold text-3xl sm:text-5xl text-deepNavy">Dekhiye Hamare Office Mein Kaam Kaise Hota Hai</h2>
+        <p class="mt-2 text-sm sm:text-base text-mutedSlate">Packing &amp; barcode QC, dedicated replacement desk, self-service showroom aur hamare dealer partners ka feedback.</p>
+      </div>
+
+      <!-- 3 Interactive Video Preview Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-14">
+        <button type="button" data-vidtitle="Packing & Barcode QC Process" data-viddesc="Dekhiye kaise har item barcode se scan aur photo-verify hokar pack hota hai, taaki galat item ya shortage ki dikkat na ho." class="video-card text-left group p-6 rounded-3xl bg-deepNavy text-white border border-royalBlue/50 hover:border-crimson transition-colors flex flex-col justify-between min-h-[210px] shadow-md">
+          <div class="flex items-center justify-between w-full">
+            <span class="text-[10px] font-bold px-2.5 py-1 rounded bg-crimson text-white uppercase">Operations Video 1</span>
+            <span class="w-10 h-10 rounded-full bg-royalBlue/40 border border-white/25 flex items-center justify-center text-white group-hover:bg-crimson group-hover:border-crimson transition-colors">▶</span>
+          </div>
+          <div class="mt-6">
+            <h3 class="font-bold text-lg text-white">Packing &amp; Barcode QC Process</h3>
+            <p class="text-xs text-white/80 mt-1">Dekhiye kaise har item scan aur photo-verify hokar pack hota hai.</p>
+          </div>
+        </button>
+
+        <button type="button" data-vidtitle="Dedicated Replacement Desk" data-viddesc="Replacement claims ko digital ticket tracking ke saath verify aur process karne ka hamara transparent counter system." class="video-card text-left group p-6 rounded-3xl bg-deepNavy text-white border border-royalBlue/50 hover:border-crimson transition-colors flex flex-col justify-between min-h-[210px] shadow-md">
+          <div class="flex items-center justify-between w-full">
+            <span class="text-[10px] font-bold px-2.5 py-1 rounded bg-crimson text-white uppercase">Replacement Video 2</span>
+            <span class="w-10 h-10 rounded-full bg-royalBlue/40 border border-white/25 flex items-center justify-center text-white group-hover:bg-crimson group-hover:border-crimson transition-colors">▶</span>
+          </div>
+          <div class="mt-6">
+            <h3 class="font-bold text-lg text-white">Dedicated Replacement Desk</h3>
+            <p class="text-xs text-white/80 mt-1">Replacement claims ko track aur verify karne ka transparent system.</p>
+          </div>
+        </button>
+
+        <button type="button" data-vidtitle="Wadiya Park Showroom & Warehouse Tour" data-viddesc="Hamare Wadiya Park, Maliwada self-service wholesale showroom, master brand stock aur dispatch desk ka live tour." class="video-card text-left group p-6 rounded-3xl bg-deepNavy text-white border border-royalBlue/50 hover:border-crimson transition-colors flex flex-col justify-between min-h-[210px] shadow-md">
+          <div class="flex items-center justify-between w-full">
+            <span class="text-[10px] font-bold px-2.5 py-1 rounded bg-crimson text-white uppercase">Showroom Tour Video 3</span>
+            <span class="w-10 h-10 rounded-full bg-royalBlue/40 border border-white/25 flex items-center justify-center text-white group-hover:bg-crimson group-hover:border-crimson transition-colors">▶</span>
+          </div>
+          <div class="mt-6">
+            <h3 class="font-bold text-lg text-white">Wadiya Park Showroom &amp; Warehouse Tour</h3>
+            <p class="text-xs text-white/80 mt-1">Hamare self-service showroom, stock inward aur dispatch team ka tour.</p>
+          </div>
+        </button>
+      </div>
+
+      <!-- 5 Authentic Dealer Feedback Cards -->
+      <div class="mb-14">
+        <h3 class="font-extrabold text-2xl text-deepNavy mb-5">Dealer Feedback — <span class="text-crimson">Hamare Partners Ki Zubaani</span></h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <div class="p-5 rounded-2xl bg-coolSlate border border-hairline flex flex-col justify-between">
+            <p class="text-xs sm:text-sm text-charcoal font-semibold leading-relaxed">"24x7 live stock aur 1-click ordering app se hamara kaafi waqt bachta hai."</p>
+            <div class="mt-4 pt-3 border-t border-hairline text-[10px] font-bold text-crimson uppercase">Dealer App Feedback</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-coolSlate border border-hairline flex flex-col justify-between">
+            <p class="text-xs sm:text-sm text-charcoal font-semibold leading-relaxed">"Dispatch time par milta hai aur barcode photo packing se bharosa rehta hai."</p>
+            <div class="mt-4 pt-3 border-t border-hairline text-[10px] font-bold text-mutedSlate uppercase">Dealer Review #2 • Partner</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-coolSlate border border-hairline flex flex-col justify-between">
+            <p class="text-xs sm:text-sm text-charcoal font-semibold leading-relaxed">"Replacement process clear aur tracked hai — status easily pata chal jaata hai."</p>
+            <div class="mt-4 pt-3 border-t border-hairline text-[10px] font-bold text-mutedSlate uppercase">Dealer Review #3 • Partner</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-coolSlate border border-hairline flex flex-col justify-between">
+            <p class="text-xs sm:text-sm text-charcoal font-semibold leading-relaxed">"Daily Collection System se payment manage karna bahut aasaan ho gaya hai."</p>
+            <div class="mt-4 pt-3 border-t border-hairline text-[10px] font-bold text-mutedSlate uppercase">Dealer Review #4 • Partner</div>
+          </div>
+          <div class="p-5 rounded-2xl bg-coolSlate border border-hairline flex flex-col justify-between">
+            <p class="text-xs sm:text-sm text-charcoal font-semibold leading-relaxed">"8+ original brands ek hi bill aur ek hi ledger par milna sabse bada plus point hai."</p>
+            <div class="mt-4 pt-3 border-t border-hairline text-[10px] font-bold text-mutedSlate uppercase">Dealer Review #5 • Partner</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Wadiya Park Hub Zone Tiles -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="p-5 rounded-2xl bg-deepNavy text-white border border-royalBlue/50 hover:border-crimson transition-colors">
+          <div class="text-[10px] text-white bg-crimson inline-block px-2 py-0.5 rounded font-bold uppercase">Zone 01 • Wadiya Park</div>
+          <div class="font-bold text-base mt-2.5">Self-Service Showroom</div>
+          <div class="text-xs text-white/75 mt-1">Open Display Racks • 8+ Brands</div>
+        </div>
+        <div class="p-5 rounded-2xl bg-deepNavy text-white border border-royalBlue/50 hover:border-crimson transition-colors">
+          <div class="text-[10px] text-white bg-royalBlue inline-block px-2 py-0.5 rounded font-bold uppercase">Zone 02 • Inventory</div>
+          <div class="font-bold text-base mt-2.5">Master Brand Stock</div>
+          <div class="text-xs text-white/75 mt-1">Organized Barcode Racks &amp; Inward</div>
+        </div>
+        <div class="p-5 rounded-2xl bg-deepNavy text-white border border-royalBlue/50 hover:border-crimson transition-colors">
+          <div class="text-[10px] text-white bg-crimson inline-block px-2 py-0.5 rounded font-bold uppercase">Zone 03 • Accounts</div>
+          <div class="font-bold text-base mt-2.5">Billing &amp; Accounts Desk</div>
+          <div class="text-xs text-white/75 mt-1">Tally Prime &amp; Daily Collection Ledger</div>
+        </div>
+        <div class="p-5 rounded-2xl bg-deepNavy text-white border border-royalBlue/50 hover:border-crimson transition-colors">
+          <div class="text-[10px] text-white bg-royalBlue inline-block px-2 py-0.5 rounded font-bold uppercase">Zone 04 • Fulfillment</div>
+          <div class="font-bold text-base mt-2.5">Packing &amp; Dispatch Zone</div>
+          <div class="text-xs text-white/75 mt-1">Barcode QC &amp; Packing Photo Proof</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 10. FRANCHISE OPPORTUNITY & 5-ROW COMPARISON TABLE                    -->
+  <!-- ===================================================================== -->
+  <section id="franchise" class="py-20 sm:py-28 bg-coolSlate border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-bold tracking-widest text-crimson uppercase">Franchise Opportunity</span>
+        <h2 class="mt-2 font-sans font-extrabold text-3xl sm:text-5xl text-deepNavy">Franchise With Us: Apne Shehar Mein Yash Marketing Banayein</h2>
+        <p class="mt-2 text-sm sm:text-base text-mutedSlate">Traditional distribution se aage badhein — hamare tech-driven model ke saath apna distribution business systematically scale karein.</p>
+      </div>
+
+      <!-- 5-Row Comparison Table -->
+      <div class="overflow-x-auto rounded-3xl border border-hairline bg-pureWhite shadow-lg mb-12">
+        <table class="w-full text-left border-collapse min-w-[640px]">
+          <thead>
+            <tr class="bg-deepNavy text-white">
+              <th class="p-5 text-xs font-extrabold uppercase tracking-wider">Particulars / Features</th>
+              <th class="p-5 font-bold text-sm text-white/75">Traditional Distributor</th>
+              <th class="p-5 font-extrabold text-sm bg-crimson text-white">Yash Marketing Franchise</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-hairline text-sm">
+            <tr>
+              <td class="p-5 font-bold text-deepNavy">Order Lene Ka Tareeka</td>
+              <td class="p-5 text-mutedSlate">Manual calls, WhatsApp par galtiyan, salesman dependency</td>
+              <td class="p-5 font-semibold text-charcoal"><span class="text-crimson font-extrabold mr-2">✓</span>24x7 Automated Dealer Ordering App with Live Stock</td>
+            </tr>
+            <tr class="bg-coolSlate/60">
+              <td class="p-5 font-bold text-deepNavy">Brand Portfolio</td>
+              <td class="p-5 text-mutedSlate">Limited 1–2 brands, slow-moving stock ka risk</td>
+              <td class="p-5 font-semibold text-charcoal"><span class="text-crimson font-extrabold mr-2">✓</span>8+ Direct Authorized Brands (boAt, Portronics, JBL, Hikvision Storage, GoBoult, Velocity, Knockout &amp; Stuffcool)</td>
+            </tr>
+            <tr>
+              <td class="p-5 font-bold text-deepNavy">Payment Recovery</td>
+              <td class="p-5 text-mutedSlate">Mahino tak paisa phansa rehta hai (High Credit Risk)</td>
+              <td class="p-5 font-semibold text-charcoal"><span class="text-crimson font-extrabold mr-2">✓</span>Structured Daily Collection System &amp; Digital Ledger</td>
+            </tr>
+            <tr class="bg-coolSlate/60">
+              <td class="p-5 font-bold text-deepNavy">Warranty &amp; Replacement</td>
+              <td class="p-5 text-mutedSlate">Untracked manual process, dealers ko clarity nahi milti</td>
+              <td class="p-5 font-semibold text-charcoal"><span class="text-crimson font-extrabold mr-2">✓</span>Dedicated Replacement Desk &amp; Ticket Tracking Software</td>
+            </tr>
+            <tr>
+              <td class="p-5 font-bold text-deepNavy">Operations &amp; Tracking</td>
+              <td class="p-5 text-mutedSlate">Stock mismatch, manual packing aur dispatch delays</td>
+              <td class="p-5 font-semibold text-charcoal"><span class="text-crimson font-extrabold mr-2">✓</span>Software-Tracked Operations (Inward, Barcode QC, Photo Packing, Dispatch)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 4 Franchise Benefits Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
+        <div class="p-6 rounded-2xl bg-pureWhite border border-hairline shadow-sm">
+          <div class="text-xs font-extrabold text-crimson uppercase mb-2">01 • Goodwill</div>
+          <h3 class="font-bold text-lg text-deepNavy mb-1">Established Brand Goodwill</h3>
+          <p class="text-xs sm:text-sm text-mutedSlate">23+ saalon ka trust aur 8+ direct authorized brands ka portfolio.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-pureWhite border border-hairline shadow-sm">
+          <div class="text-xs font-extrabold text-crimson uppercase mb-2">02 • Tech Setup</div>
+          <h3 class="font-bold text-lg text-deepNavy mb-1">Complete Tech Setup</h3>
+          <p class="text-xs sm:text-sm text-mutedSlate">Ordering App, FMS Billing aur Stock Tracking hum aapko set karke denge.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-pureWhite border border-hairline shadow-sm">
+          <div class="text-xs font-extrabold text-crimson uppercase mb-2">03 • Training</div>
+          <h3 class="font-bold text-lg text-deepNavy mb-1">Staff Training &amp; SOPs</h3>
+          <p class="text-xs sm:text-sm text-mutedSlate">Aapki team ko hamare tested operational workflows ki poori training milegi.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-pureWhite border border-hairline shadow-sm">
+          <div class="text-xs font-extrabold text-crimson uppercase mb-2">04 • Readiness</div>
+          <h3 class="font-bold text-lg text-deepNavy mb-1">Ready-to-Run Operational Setup</h3>
+          <p class="text-xs sm:text-sm text-mutedSlate">Structured inventory, billing aur daily collection processes ke saath disciplined scaling.</p>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <a href="#partner" data-preset="Franchise Opportunity Inquiry" class="preset-cta inline-flex items-center gap-2 px-7 py-4 rounded-xl bg-crimson hover:bg-crimsonHover text-white font-bold text-sm sm:text-base shadow-lg transition-colors">
+          Apply for Franchise →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 11. B2B DISTRIBUTION AUTOMATION SOFTWARE                              -->
+  <!-- ===================================================================== -->
+  <section id="b2bSoftware" class="py-20 sm:py-28 bg-deepNavy text-white grid-navy">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-bold tracking-widest text-crimson bg-pureWhite px-2.5 py-0.5 rounded uppercase">Run Your Business Like A Pro</span>
+        <h2 class="mt-3 font-sans font-extrabold text-3xl sm:text-5xl text-white">Automate Your Distribution Business With Our Systems &amp; Software!</h2>
+        <p class="mt-3 text-sm sm:text-base text-white/80 leading-relaxed">
+          Kya aap ek distributor ya wholesaler hain aur rozana stock mismatch, late dispatch, staff task tracking aur payment recovery se pareshan hain? Hamara in-house B2B Distribution Automation Suite dekhein aur apne operations ko systematically upgrade karein.
+        </p>
+      </div>
+
+      <!-- 4 Bento Feature Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+        <div class="p-6 rounded-2xl bg-royalBlue/20 border border-white/15 hover:border-crimson transition-colors">
+          <div class="text-[11px] font-extrabold text-white bg-crimson inline-block px-2 py-0.5 rounded uppercase mb-2">01 • FMS</div>
+          <h3 class="font-bold text-lg text-white mb-1">Order-to-Delivery FMS</h3>
+          <p class="text-xs sm:text-sm text-white/80">Track billing, packing, and every single dispatch live.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-royalBlue/20 border border-white/15 hover:border-crimson transition-colors">
+          <div class="text-[11px] font-extrabold text-white bg-crimson inline-block px-2 py-0.5 rounded uppercase mb-2">02 • Photo QC</div>
+          <h3 class="font-bold text-lg text-white mb-1">QC &amp; Photo Verification</h3>
+          <p class="text-xs sm:text-sm text-white/80">Mandatory photo proof for packing, stock inward, and staff tasks.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-royalBlue/20 border border-white/15 hover:border-crimson transition-colors">
+          <div class="text-[11px] font-extrabold text-white bg-crimson inline-block px-2 py-0.5 rounded uppercase mb-2">03 • Inward</div>
+          <h3 class="font-bold text-lg text-white mb-1">Stock Inward &amp; Shortage Tracker</h3>
+          <p class="text-xs sm:text-sm text-white/80">Master carton aur invoice verification for higher accuracy.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-royalBlue/20 border border-white/15 hover:border-crimson transition-colors">
+          <div class="text-[11px] font-extrabold text-white bg-crimson inline-block px-2 py-0.5 rounded uppercase mb-2">04 • Team</div>
+          <h3 class="font-bold text-lg text-white mb-1">Staff Task &amp; Branch Monitor</h3>
+          <p class="text-xs sm:text-sm text-white/80">Daily/Weekly staff tasks and live location-lock logs.</p>
+        </div>
+      </div>
+
+      <!-- Featured Wide Card: Complete B2B ERP & App Suite -->
+      <div class="p-7 sm:p-10 rounded-3xl bg-[#08173A] border-2 border-crimson mb-8 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold text-white bg-royalBlue px-2.5 py-0.5 rounded uppercase">Battle-Tested In-House Stack</span>
+          <h3 class="mt-2 font-extrabold text-2xl sm:text-3xl text-white">Complete B2B ERP &amp; App Suite</h3>
+          <p class="mt-2 text-sm text-white/80">Built and used daily for 500+ active dealers and high-volume dispatches at Yash Marketing.</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-5 text-xs font-bold text-white">
+            <div><span class="text-crimson font-extrabold mr-2">✓</span>Custom Dealer Ordering App</div>
+            <div><span class="text-crimson font-extrabold mr-2">✓</span>Dispatch &amp; Delivery Tracking</div>
+            <div><span class="text-crimson font-extrabold mr-2">✓</span>Replacement Backend System</div>
+            <div><span class="text-crimson font-extrabold mr-2">✓</span>100% Cloud-Based &amp; Mobile-Friendly</div>
+          </div>
+        </div>
+        <div class="shrink-0">
+          <a href="#partner" data-preset="Buy B2B Automation Software" class="preset-cta inline-flex items-center gap-2 px-7 py-4 rounded-xl bg-crimson hover:bg-crimsonHover text-white font-bold text-sm shadow-lg transition-colors">
+            Book a Free Software Demo →
+          </a>
+        </div>
+      </div>
+
+      <!-- High-Contrast Pure White Existing Dealer Banner -->
+      <div class="p-6 sm:p-8 rounded-3xl bg-pureWhite text-charcoal flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-xl">
+        <div>
+          <span class="text-[11px] font-extrabold text-crimson uppercase">Existing Dealer Portal</span>
+          <h3 class="font-extrabold text-2xl text-deepNavy mt-1">Existing Dealer Hain? Seedha App Se Order Place Karein!</h3>
+          <p class="text-sm text-mutedSlate mt-1">24x7 live stock dekhein, transparent wholesale rates check karein aur 8+ brands ek hi GST ledger par order karein.</p>
+        </div>
+        <a href="#liveApps" class="shrink-0 px-6 py-3.5 rounded-xl bg-deepNavy hover:bg-crimson text-white font-bold text-xs sm:text-sm transition-colors text-center">
+          Open Dealer App Preview →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 12. PARTNER WITH US / WHATSAPP-FIRST INQUIRY & DEEP NAVY FOOTER       -->
+  <!-- ===================================================================== -->
+  <section id="partner" class="py-20 sm:py-28 bg-coolSlate">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <!-- Left Card: Head Office Contact -->
+        <div class="lg:col-span-5 space-y-5">
+          <span class="inline-block px-3 py-1 rounded-full bg-deepNavy text-white font-bold text-[11px] tracking-widest uppercase">
+            Head Office Contact
+          </span>
+          <h2 class="font-sans font-extrabold text-3xl sm:text-5xl text-deepNavy">Partner With Us / Send Inquiry</h2>
+          <p class="text-sm text-mutedSlate leading-relaxed">
+            Naye Dealer banne, Franchise lene, ya hamara B2B Software demo book karne ke liye yeh form bharein. Hamari team jald aapse sampark karegi.
+          </p>
+
+          <div class="p-6 rounded-2xl bg-pureWhite border border-hairline space-y-4 text-sm shadow-sm">
+            <div>
+              <div class="text-[10px] font-bold text-mutedSlate uppercase">Proprietor</div>
+              <div class="font-extrabold text-lg text-deepNavy mt-0.5">Yash Barlota</div>
+            </div>
+            <div>
+              <div class="text-[10px] font-bold text-mutedSlate uppercase">Showroom &amp; Head Office</div>
+              <div class="font-bold text-charcoal mt-0.5">Shop No. 71, M.R. Trade Centre, Wadiya Park, Maliwada, Ahilyanagar (Ahmednagar), Maharashtra 414001</div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+              <div>
+                <div class="text-[10px] font-bold text-mutedSlate uppercase">Office &amp; WhatsApp</div>
+                <a href="https://wa.me/918378811922" target="_blank" rel="noopener noreferrer" class="font-extrabold text-base text-crimson hover:underline">
+                  +91 83788 11922
+                </a>
+              </div>
+              <div>
+                <div class="text-[10px] font-bold text-mutedSlate uppercase">Management Desk</div>
+                <a href="tel:+918805566651" class="font-extrabold text-base text-deepNavy hover:text-crimson">
+                  +91 88055 66651
+                </a>
+              </div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=M.R.+Trade+Centre,+Wadiya+Park,+Maliwada,+Ahmednagar,+Maharashtra+414001" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full py-3 rounded-xl bg-deepNavy hover:bg-royalBlue text-white font-bold text-xs transition-colors">
+              Open Location in Google Maps →
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Card: Interactive Inquiry Form -->
+        <div class="lg:col-span-7 bg-pureWhite border border-hairline rounded-3xl p-6 sm:p-10 shadow-lg">
+          <form id="partnerForm" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="pShop" class="block text-xs font-bold text-deepNavy uppercase mb-1.5">Shop / Business Name</label>
+                <input id="pShop" type="text" required placeholder="e.g. Shree Mobile Shopee" class="w-full px-4 py-3 rounded-xl border border-hairline bg-coolSlate text-charcoal text-sm focus:outline-none focus:border-royalBlue" />
+              </div>
+              <div>
+                <label for="pName" class="block text-xs font-bold text-deepNavy uppercase mb-1.5">Your Name</label>
+                <input id="pName" type="text" required placeholder="e.g. Rajesh Patil" class="w-full px-4 py-3 rounded-xl border border-hairline bg-coolSlate text-charcoal text-sm focus:outline-none focus:border-royalBlue" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="pCity" class="block text-xs font-bold text-deepNavy uppercase mb-1.5">City / Area</label>
+                <input id="pCity" type="text" required placeholder="e.g. Ahilyanagar / Sangamner" class="w-full px-4 py-3 rounded-xl border border-hairline bg-coolSlate text-charcoal text-sm focus:outline-none focus:border-royalBlue" />
+              </div>
+              <div>
+                <label for="pPhone" class="block text-xs font-bold text-deepNavy uppercase mb-1.5">Phone Number</label>
+                <input id="pPhone" type="tel" required placeholder="e.g. +91 98XXXXXXXX" class="w-full px-4 py-3 rounded-xl border border-hairline bg-coolSlate text-charcoal text-sm focus:outline-none focus:border-royalBlue" />
+              </div>
+            </div>
+
+            <div>
+              <label for="pType" class="block text-xs font-bold text-deepNavy uppercase mb-1.5">Inquiry Type</label>
+              <select id="pType" required class="w-full px-4 py-3 rounded-xl border border-hairline bg-coolSlate text-charcoal text-sm focus:outline-none focus:border-royalBlue">
+                <option value="New Dealer & Ordering App Access">New Dealer &amp; Ordering App Access</option>
+                <option value="Franchise Opportunity Inquiry">Franchise Opportunity Inquiry</option>
+                <option value="Buy B2B Automation Software">Buy B2B Automation Software</option>
+                <option value="Bulk Order Inquiry">Bulk Order Inquiry</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="pMsg" class="block text-xs font-bold text-deepNavy uppercase mb-1.5">Message</label>
+              <textarea id="pMsg" rows="3" placeholder="Tell us about your shop or requirement..." class="w-full px-4 py-3 rounded-xl border border-hairline bg-coolSlate text-charcoal text-sm focus:outline-none focus:border-royalBlue"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-4 rounded-xl bg-crimson hover:bg-crimsonHover text-white font-bold text-sm sm:text-base shadow-lg transition-colors">
+              Send Inquiry on WhatsApp (+91 83788 11922) →
+            </button>
+          </form>
+
+          <!-- Instant On-Page Confirmation Toast -->
+          <div id="partnerConfirm" class="hidden mt-5 p-4 rounded-2xl bg-deepNavy text-white flex flex-wrap items-center justify-between gap-3">
+            <div class="text-xs sm:text-sm"><strong class="text-crimson bg-pureWhite px-1.5 py-0.5 rounded mr-1">Inquiry Ready!</strong> Opening WhatsApp with your pre-formatted message.</div>
+            <a id="partnerWaLink" href="#" target="_blank" rel="noopener noreferrer" class="text-xs font-bold underline text-white">Open WhatsApp →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEEP NAVY ARCHITECTURAL FOOTER WITH FLAT PURE WHITE YM PRIMARY WORDMARK -->
+  <footer class="bg-deepNavy text-white/80 py-12 border-t border-royalBlue/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-white/15">
+      <div class="md:col-span-5 space-y-3">
+        <div class="ym-wordmark-card px-3 py-2">
+          <span class="ym-logo-slot" data-size="card"></span>
+        </div>
+        <p class="text-xs leading-relaxed text-white/80">
+          Parent company established in <span class="font-serif font-bold text-white">2003</span>. Tech-driven B2B mobile accessories distributor serving 500+ active dealers with 8+ direct authorized brands, 100% genuine GST billing, and Easy Daily Collection System.
+        </p>
+      </div>
+      <div class="md:col-span-4">
+        <div class="text-[11px] font-extrabold text-white uppercase tracking-wider mb-3">Quick Navigation</div>
+        <div class="grid grid-cols-2 gap-2 text-xs">
+          <a href="#act2" class="hover:text-white">Founder's Vision</a>
+          <a href="#act3" class="hover:text-white">B.E.S.T. Pillars</a>
+          <a href="#act4" class="hover:text-white">Smart Shelf Refill</a>
+          <a href="#showroom" class="hover:text-white">Showroom &amp; Onboarding</a>
+          <a href="#liveApps" class="hover:text-white">Live Apps Suite</a>
+          <a href="#franchise" class="hover:text-white">Franchise</a>
+        </div>
+      </div>
+      <div class="md:col-span-3 text-xs space-y-1.5">
+        <div class="text-white font-extrabold uppercase tracking-wider mb-2">Head Office Contact</div>
+        <div>Proprietor: Yash Barlota</div>
+        <div>Wadiya Park, Maliwada, Ahilyanagar</div>
+        <div class="text-white font-extrabold">WhatsApp: +91 83788 11922</div>
+        <div class="text-white/80">Mgmt Desk: +91 88055 66651</div>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-white/70">
+      <span>© 2026 Yash Marketing. All Rights Reserved.</span>
+      <span class="font-bold text-white">www.yashmarketing.co</span>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- DEALER ORDER PREVIEW MODAL                                            -->
+  <!-- ===================================================================== -->
+  <div id="orderPreviewModal" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle" class="hidden fixed inset-0 z-50 bg-deepNavy/85 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="modal-card bg-pureWhite rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl border border-hairline">
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-xs font-extrabold text-crimson uppercase">Dealer App // Order Preview</span>
+        <button id="closeModalBtn" type="button" aria-label="Close modal" class="p-1.5 rounded-lg hover:bg-coolSlate text-deepNavy font-bold">✕</button>
+      </div>
+      <h3 id="orderModalTitle" class="font-extrabold text-2xl text-deepNavy mb-1">Single-Invoice Order Summary</h3>
+      <p id="modalOrderSummary" class="text-xs sm:text-sm text-mutedSlate mb-4"></p>
+      <div id="modalItemsList" class="space-y-2 mb-6"></div>
+      <a id="modalWaBtn" href="https://wa.me/918378811922" target="_blank" rel="noopener noreferrer" class="block w-full py-3.5 rounded-xl bg-crimson hover:bg-crimsonHover text-white text-center font-bold text-sm transition-colors">
+        Send Sample Order on WhatsApp (+91 83788 11922) →
+      </a>
+    </div>
+  </div>
+
+  <!-- VIDEO SHOWCASE PREVIEW MODAL -->
+  <div id="videoModal" role="dialog" aria-modal="true" aria-labelledby="vidModalTitle" class="hidden fixed inset-0 z-50 bg-deepNavy/85 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="modal-card bg-deepNavy text-white rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 border-2 border-crimson shadow-2xl">
+      <div class="flex items-center justify-between mb-4">
+        <span class="text-xs font-extrabold text-crimson bg-pureWhite px-2 py-0.5 rounded uppercase">Wadiya Park Hub // Live Preview</span>
+        <button id="closeVidModalBtn" type="button" aria-label="Close video preview" class="p-1.5 rounded-lg hover:bg-royalBlue/40 text-white font-bold">✕</button>
+      </div>
+      <div class="h-44 rounded-2xl bg-[#08173A] border border-royalBlue/50 flex flex-col items-center justify-center mb-5 relative overflow-hidden">
+        <div class="animate-laser-y absolute inset-x-8 top-4 h-[2px] bg-crimson shadow-[0_0_12px_2px_rgba(230,0,0,0.9)]"></div>
+        <div class="text-xs text-white/75 font-bold uppercase tracking-wider">Live Operations Reel</div>
+        <div id="vidModalTitle" class="font-extrabold text-lg text-white mt-1 text-center px-4"></div>
+      </div>
+      <p id="vidModalDesc" class="text-sm text-white/85 leading-relaxed mb-6"></p>
+      <a id="vidModalWaBtn" href="https://wa.me/918378811922" target="_blank" rel="noopener noreferrer" class="block w-full py-3 rounded-xl bg-crimson hover:bg-crimsonHover text-white text-center font-bold text-sm transition-colors">
+        Request Full Live Video on WhatsApp →
+      </a>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SELF-CONTAINED INTERACTIVE ENGINE                                     -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+      try {
+        /* -------------------------------------------------------------------
+           0. LIVE APP PORTAL URLS CONFIG
+           Paste your exact Google Apps Script (/exec) deployment URLs below
+           whenever you want each tab's "Open Portal ↗" button to route
+           directly to its dedicated GAS app instead of the Master Portal.
+        ------------------------------------------------------------------- */
+        const LIVE_APP_URLS = {
+          masterPortal: 'https://yash-marketing-master-app.vercel.app',
+          dealerApp: '',       // Paste Dealer Ordering App GAS /exec URL here
+          orderApp: '',        // Paste Order Control Tower GAS /exec URL here
+          replacementApp: '',  // Paste Help Ticket & Replacement GAS /exec URL here
+          marketApp: ''        // Paste Market Visit GAS /exec URL here
+        };
+
+        const resolvePortalUrl = (key) => LIVE_APP_URLS[key] || LIVE_APP_URLS.masterPortal;
+        const wirePortalBtn = (id, key) => {
+          const el = document.getElementById(id);
+          if (el) el.href = resolvePortalUrl(key);
+        };
+        wirePortalBtn('masterPortalHeaderLink', 'masterPortal');
+        wirePortalBtn('dealerPortalBtn', 'dealerApp');
+        wirePortalBtn('orderPortalBtn', 'orderApp');
+        wirePortalBtn('replacementPortalBtn', 'replacementApp');
+        wirePortalBtn('marketPortalBtn', 'marketApp');
+
+        const clamp01 = (v) => Math.max(0, Math.min(1, v));
+        const lerp = (a, b, t) => a + (b - a) * t;
+        const fmtINR = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
+        const buildWhatsAppUrl = (message) =>
+          'https://wa.me/918378811922?text=' + encodeURIComponent(message);
+
+        /* -------------------------------------------------------------------
+           1. OFFICIAL YM PRIMARY WORDMARK SVG INJECTOR (FLAT WHITE CARD)
+        ------------------------------------------------------------------- */
+        function createYmWordmarkHtml(size) {
+          const hClass = size === 'sm' ? 'h-6' : size === 'nav' ? 'h-8 sm:h-9' : 'h-8';
+          return `
+            <span class="relative inline-flex items-center">
+              <svg viewBox="0 0 218 52" class="${hClass} w-auto block" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Yash Marketing Official Logo">
+                <text x="2" y="42" fill="#E60000" font-family="Tinos, Georgia, serif" font-size="46" font-weight="700">Y</text>
+                <text x="33" y="42" fill="#222222" font-family="Tinos, Georgia, serif" font-size="46" font-weight="700">M</text>
+                <line x1="80" y1="9" x2="214" y2="9" stroke="#222222" stroke-width="2"/>
+                <text x="82" y="24" font-family="Open Sans, sans-serif" font-size="12.5" font-weight="800" letter-spacing="3.2">
+                  <tspan fill="#E60000">Y</tspan><tspan fill="#222222">ASH</tspan>
+                </text>
+                <text x="82" y="38" font-family="Open Sans, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.6">
+                  <tspan fill="#E60000">M</tspan><tspan fill="#222222">ARKETING</tspan>
+                </text>
+                <line x1="80" y1="43" x2="214" y2="43" stroke="#222222" stroke-width="2"/>
+              </svg>
+              <img src="./logos/yash-marketing.png" alt="Yash Marketing" class="hidden absolute inset-0 w-full h-full object-contain bg-pureWhite" onload="this.classList.remove('hidden'); this.previousElementSibling.style.opacity='0';" onerror="this.remove();" />
+            </span>
+          `;
+        }
+        document.querySelectorAll('.ym-logo-slot').forEach((slot) => {
+          slot.innerHTML = createYmWordmarkHtml(slot.dataset.size || 'card');
+        });
+
+        // Mobile Drawer Toggle
+        const mobileNavBtn = document.getElementById('mobileNavBtn');
+        const mobileNavMenu = document.getElementById('mobileNavMenu');
+        if (mobileNavBtn && mobileNavMenu) {
+          mobileNavBtn.addEventListener('click', () => {
+            const isHidden = mobileNavMenu.classList.toggle('hidden');
+            mobileNavBtn.setAttribute('aria-expanded', String(!isHidden));
+          });
+          document.querySelectorAll('.mob-item').forEach((el) =>
+            el.addEventListener('click', () => {
+              mobileNavMenu.classList.add('hidden');
+              mobileNavBtn.setAttribute('aria-expanded', 'false');
+            })
+          );
+        }
+
+        // Preset Inquiry Type CTAs
+        document.querySelectorAll('.preset-cta').forEach((el) => {
+          el.addEventListener('click', () => {
+            const preset = el.getAttribute('data-preset');
+            const sel = document.getElementById('pType');
+            if (preset && sel) sel.value = preset;
+          });
+        });
+
+        /* -------------------------------------------------------------------
+           2. EXACT ORIGINAL 8 AUTHORIZED PARTNER BRAND LOGOS (VERBATIM SVG)
+        ------------------------------------------------------------------- */
+        const officialBrands = [
+          {
+            slug: 'boat',
+            name: 'boAt',
+            products: 'TWS Earbuds, Neckbands & Smartwatches',
+            salesAdd: 85000,
+            svg: `<svg viewBox="0 0 116 32" class="h-6 w-auto" fill="none" aria-label="boAt">
+              <text x="4" y="25" fill="none" stroke="#111111" stroke-width="1.6" font-family="Open Sans, sans-serif" font-size="25" font-weight="800">bo</text>
+              <path d="M43 25 L56 4 L68 25 L59.5 25 L56 17.5 L50 25 Z" fill="#E60000"/>
+              <path d="M53.2 15.8 L58.6 15.8 L56 11 Z" fill="#FFFFFF"/>
+              <text x="70" y="25" fill="none" stroke="#111111" stroke-width="1.6" font-family="Open Sans, sans-serif" font-size="25" font-weight="800">t</text>
+            </svg>`,
+            packSvg: `<svg viewBox="0 0 120 34" class="w-full h-8" fill="none"><rect x="6" y="5" width="32" height="24" rx="6" fill="#0B1F4B" stroke="#E60000" stroke-width="1.5"/><line x1="6" y1="14" x2="38" y2="14" stroke="#E60000" stroke-width="1.3"/><rect x="46" y="4" width="24" height="26" rx="6" fill="#0B1F4B" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="58" cy="17" r="5" stroke="#E60000" stroke-width="1.5"/><rect x="78" y="5" width="34" height="24" rx="6" fill="#0B1F4B" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="95" cy="17" r="4" fill="#E60000"/></svg>`
+          },
+          {
+            slug: 'portronics',
+            name: 'Portronics',
+            products: 'Fast Chargers, Cables & Smart Gadgets',
+            salesAdd: 80000,
+            svg: `<svg viewBox="0 0 162 30" class="h-5 w-auto" fill="none" aria-label="Portronics">
+              <rect x="2" y="3" width="24" height="24" rx="5" fill="#E60000"/>
+              <path d="M8.5 22 V8.5 H17.5 C19.8 8.5 21 9.8 21 12.2 C21 14.6 19.8 16 17.5 16 H12.5 V12.5 H16.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"/>
+              <text x="33" y="21" fill="#2B2B2B" font-family="Open Sans, sans-serif" font-size="16" font-weight="800" letter-spacing="0.04em">PORTRONICS</text>
+            </svg>`,
+            packSvg: `<svg viewBox="0 0 120 34" class="w-full h-8" fill="none"><rect x="6" y="4" width="28" height="26" rx="5" fill="#0B1F4B" stroke="#E60000" stroke-width="1.5"/><text x="20" y="20" text-anchor="middle" fill="#FFFFFF" font-family="Open Sans" font-size="7.5" font-weight="800">65W</text><rect x="46" y="4" width="28" height="26" rx="5" fill="#0B1F4B" stroke="#FFFFFF" stroke-width="1.3"/><text x="60" y="20" text-anchor="middle" fill="#E60000" font-family="Open Sans" font-size="7.5" font-weight="800">GaN</text><rect x="86" y="4" width="28" height="26" rx="5" fill="#0B1F4B" stroke="#FFFFFF" stroke-width="1.3"/><text x="100" y="20" text-anchor="middle" fill="#FFFFFF" font-family="Open Sans" font-size="7.5" font-weight="800">HUB</text></svg>`
+          },
+          {
+            slug: 'jbl',
+            name: 'JBL',
+            products: 'Portable Bluetooth Speakers & Audio',
+            salesAdd: 95000,
+            svg: `<svg viewBox="0 0 92 34" class="h-6 w-auto" fill="none" aria-label="JBL">
+              <polygon points="8,4 18,4 13,15" fill="#E62E04"/>
+              <circle cx="13" cy="20.5" r="2.6" fill="#E62E04"/>
+              <text x="21" y="27" fill="#E62E04" font-family="Open Sans, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.02em">JBL</text>
+            </svg>`,
+            packSvg: `<svg viewBox="0 0 120 34" class="w-full h-8" fill="none"><rect x="6" y="6" width="48" height="22" rx="7" fill="#0B1F4B" stroke="#E60000" stroke-width="1.5"/><circle cx="20" cy="17" r="5" stroke="#E60000" stroke-width="1.5"/><circle cx="40" cy="17" r="5" stroke="#E60000" stroke-width="1.5"/><rect x="66" y="6" width="48" height="22" rx="7" fill="#0B1F4B" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="80" cy="17" r="5" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="100" cy="17" r="5" stroke="#FFFFFF" stroke-width="1.3"/></svg>`
+          },
+          {
+            slug: 'hikvision',
+            name: 'Hikvision',
+            products: 'Memory Cards & USB Pendrives',
+            salesAdd: 85000,
+            svg: `<svg viewBox="0 0 154 28" class="h-5 w-auto" fill="none" aria-label="Hikvision">
+              <text x="77" y="21" text-anchor="middle" font-family="Open Sans, sans-serif" font-size="20" font-weight="800" font-style="italic" letter-spacing="0.04em"><tspan fill="#D71920">HIK</tspan><tspan fill="#6B7280">VISION</tspan></text>
+              <text x="142" y="11" fill="#6B7280" font-family="Open Sans, sans-serif" font-size="7" font-weight="700">®</text>
+            </svg>`,
+            packSvg: `<svg viewBox="0 0 120 34" class="w-full h-8" fill="none"><path d="M10 6 H30 L34 10 V28 H10 Z" fill="#0B1F4B" stroke="#E60000" stroke-width="1.5"/><rect x="14" y="10" width="14" height="5" rx="1" fill="#E60000"/><text x="22" y="24" text-anchor="middle" fill="#FFFFFF" font-family="Open Sans" font-size="6.5" font-weight="800">128GB</text><rect x="46" y="7" width="18" height="20" rx="3" fill="#0B1F4B" stroke="#FFFFFF" stroke-width="1.3"/><rect x="50" y="2" width="10" height="5" rx="1" fill="#CBD5E1"/><text x="55" y="20" text-anchor="middle" fill="#FFFFFF" font-family="Open Sans" font-size="6" font-weight="800">USB</text><path d="M78 6 H98 L102 10 V28 H78 Z" fill="#0B1F4B" stroke="#FFFFFF" stroke-width="1.3"/><rect x="82" y="10" width="14" height="5" rx="1" fill="#E60000"/><text x="90" y="24" text-anchor="middle" fill="#FFFFFF" font-family="Open Sans" font-size="6.5" font-weight="800">64GB</text></svg>`
+          },
+          {
+            slug: 'goboult',
+            name: 'GoBoult',
+            products: 'TWS, Smartwatches & Audio',
+            salesAdd: 80000,
+            svg: `<svg viewBox="0 0 118 36" class="h-7 w-auto" fill="none" aria-label="GoBoult">
+              <circle cx="48" cy="11" r="6.5" stroke="#111111" stroke-width="2.6"/>
+              <circle cx="48" cy="11" r="1.8" fill="#111111"/>
+              <path d="M60 5 H72 L65 17.5" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="59" y="31" text-anchor="middle" fill="#111111" font-family="Open Sans, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.22em">GOBOULT</text>
+            </svg>`,
+            packSvg: `<svg viewBox="0 0 120 34" class="w-full h-8" fill="none"><rect x="12" y="4" width="24" height="26" rx="6" fill="#0B1F4B" stroke="#E60000" stroke-width="1.5"/><circle cx="24" cy="17" r="5" stroke="#FFFFFF" stroke-width="1.3"/><rect x="46" y="6" width="28" height="22" rx="6" fill="#0B1F4B" stroke="#FFFFFF" stroke-width="1.3"/><line x1="46" y1="14" x2="74" y2="14" stroke="#E60000" stroke-width="1.3"/><rect x="84" y="4" width="24" height="26" rx="6" fill="#0B1F4B" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="96" cy="17" r="5" stroke="#E60000" stroke-width="1.3"/></svg>`
+          },
+          {
+            slug: 'velocity',
+            name: 'Velocity',
+            products: 'Fast Chargers, Cables & Audio',
+            salesAdd: 70000,
+            svg: `<svg viewBox="0 0 112 36" class="h-7 w-auto" fill="none" aria-label="Velocity">
+              <path d="M44 4 L55 17 L68 3 L62 3 L55 11.5 L49 4 Z" fill="#64748B"/>
+              <text x="56" y="27" text-anchor="middle" fill="#334155" font-family="Open Sans, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.16em">VELOCITY</text>
+              <path d="M30 32 Q56 29 82 32" stroke="#64748B" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>`,
+            packSvg: `<svg viewBox="0 0 120 34" class="w-full h-8" fill="none"><path d="M14 27 C14 8, 38 8, 38 27" stroke="#E60000" stroke-width="2.5" stroke-linecap="round"/><path d="M48 27 C48 8, 72 8, 72 27" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/><path d="M82 27 C82 8, 106 8, 106 27" stroke="#E60000" stroke-width="2.5" stroke-linecap="round"/></svg>`
+          },
+          {
+            slug: 'knockout',
+            name: 'Knockout',
+            products: 'Mobile Security & Retail Accessories',
+            salesAdd: 75000,
+            svg: `<svg viewBox="0 0 152 34" class="h-6 w-auto" fill="none" aria-label="Knockout">
+              <text x="8" y="20" fill="#111111" font-family="Open Sans, sans-serif" font-size="17" font-weight="800" letter-spacing="0.04em">KNOCK</text>
+              <circle cx="88" cy="14" r="6.2" stroke="#111111" stroke-width="2.6"/>
+              <circle cx="88" cy="6.2" r="2.2" fill="#E60000"/>
+              <text x="98" y="20" fill="#111111" font-family="Open Sans, sans-serif" font-size="17" font-weight="800" letter-spacing="0.04em">UT</text>
+              <text x="76" y="30" text-anchor="middle" fill="#64748B" font-family="Open Sans, sans-serif" font-size="6.2" font-weight="700" letter-spacing="0.18em">KELOCK INDIA PVT. LTD.</text>
+            </svg>`,
+            packSvg: `<svg viewBox="0 0 120 34" class="w-full h-8" fill="none"><rect x="12" y="5" width="24" height="24" rx="4" fill="#0B1F4B" stroke="#E60000" stroke-width="1.5"/><rect x="48" y="5" width="24" height="24" rx="4" fill="#0B1F4B" stroke="#FFFFFF" stroke-width="1.3"/><rect x="84" y="5" width="24" height="24" rx="4" fill="#0B1F4B" stroke="#E60000" stroke-width="1.5"/><circle cx="24" cy="17" r="3" fill="#E60000"/><circle cx="60" cy="17" r="3" fill="#FFFFFF"/><circle cx="96" cy="17" r="3" fill="#E60000"/></svg>`
+          },
+          {
+            slug: 'stuffcool',
+            name: 'Stuffcool',
+            products: 'GaN Chargers, Powerbanks & Cables',
+            salesAdd: 85000,
+            svg: `<svg viewBox="0 0 144 30" class="h-5 w-auto" fill="none" aria-label="Stuffcool">
+              <path d="M15 5.5 L25.5 23.5 H4.5 Z" stroke="#20B7C9" stroke-width="3.2" stroke-linejoin="round"/>
+              <text x="33" y="22" fill="#2B2B2B" font-family="Open Sans, sans-serif" font-size="19" font-weight="800" letter-spacing="-0.02em">stuffcool</text>
+            </svg>`,
+            packSvg: `<svg viewBox="0 0 120 34" class="w-full h-8" fill="none"><rect x="8" y="5" width="28" height="24" rx="5" fill="#0B1F4B" stroke="#20B7C9" stroke-width="1.5"/><circle cx="22" cy="17" r="6" stroke="#FFFFFF" stroke-width="1.4"/><rect x="46" y="5" width="28" height="24" rx="5" fill="#0B1F4B" stroke="#E60000" stroke-width="1.5"/><text x="60" y="20" text-anchor="middle" fill="#FFFFFF" font-family="Open Sans" font-size="7" font-weight="800">GaN</text><rect x="84" y="5" width="28" height="24" rx="5" fill="#0B1F4B" stroke="#FFFFFF" stroke-width="1.3"/><text x="98" y="20" text-anchor="middle" fill="#20B7C9" font-family="Open Sans" font-size="6.5" font-weight="800">PB</text></svg>`
+          }
+        ];
+
+        function renderBrandLogoHtml(brand, imgHeightClass) {
+          return `
+            <span class="relative inline-flex items-center justify-center">
+              ${brand.svg}
+              <img src="./logos/${brand.slug}.png" alt="${brand.name}" class="hidden absolute inset-0 w-full h-full ${imgHeightClass || 'h-6'} object-contain bg-pureWhite" onload="this.classList.remove('hidden'); this.previousElementSibling.style.opacity='0';" onerror="this.remove();" />
+            </span>
+          `;
+        }
+
+        // 1) Populate Hero 2x4 Partner Endorsement Lockup Grid
+        const heroBrandLockupGrid = document.getElementById('heroBrandLockupGrid');
+        if (heroBrandLockupGrid) {
+          heroBrandLockupGrid.innerHTML = officialBrands.map((b) => `
+            <div class="h-12 px-2.5 rounded-xl bg-pureWhite border border-hairline flex items-center justify-center shadow-sm overflow-hidden">
+              ${renderBrandLogoHtml(b, 'h-6')}
+            </div>
+          `).join('');
+        }
+
+        // 2) Populate Running Brand Marquee Strip (STRICTLY 8 Official Logos Only)
+        const brandMarqueeTrack = document.getElementById('brandMarqueeTrack');
+        if (brandMarqueeTrack) {
+          const singleSet = officialBrands.map((b) => `
+            <div class="h-16 w-44 px-4 rounded-2xl bg-pureWhite border border-hairline shadow-sm flex items-center justify-center shrink-0">
+              ${renderBrandLogoHtml(b, 'h-8')}
+            </div>
+          `).join('');
+          brandMarqueeTrack.innerHTML = `
+            <div class="flex items-center gap-5 px-2.5">${singleSet}</div>
+            <div class="flex items-center gap-5 px-2.5" aria-hidden="true">${singleSet}</div>
+          `;
+        }
+
+        /* -------------------------------------------------------------------
+           3. ACT 4 — SMART RETAIL SHELF AUTO-REFILL (8 BRANDS)
+        ------------------------------------------------------------------- */
+        const retailShelvesGrid = document.getElementById('retailShelvesGrid');
+        const shelfStepPills = document.getElementById('shelfStepPills');
+        let manualShelfCount = null;
+        let autoFillTimer = null;
+
+        function renderRetailShelvesStructure() {
+          if (!retailShelvesGrid || !shelfStepPills) return;
+          retailShelvesGrid.innerHTML = officialBrands.map((b, idx) => `
+            <button type="button" data-sidx="${idx + 1}" class="retail-shelf relative text-left rounded-2xl bg-deepNavy border border-white/15 p-3 min-h-[112px] overflow-hidden cursor-pointer min-w-0">
+              <!-- Empty Pegboard View -->
+              <div class="shelf-empty-view absolute inset-0 p-3 flex flex-col justify-between">
+                <div class="flex items-center justify-between text-[9px] font-bold text-white/60">
+                  <span>SHELF 0${idx + 1}</span>
+                  <span class="px-1.5 py-0.5 rounded bg-royalBlue/30 text-white/75">OUT OF STOCK</span>
+                </div>
+                <div class="flex items-center justify-center gap-2 my-1">
+                  <span class="w-7 h-7 rounded-lg border border-dashed border-white/25"></span>
+                  <span class="w-7 h-7 rounded-lg border border-dashed border-white/25"></span>
+                  <span class="w-7 h-7 rounded-lg border border-dashed border-white/25"></span>
+                </div>
+                <div class="text-[10px] font-semibold text-white/60 truncate">${b.name} • Empty Pegs</div>
+              </div>
+
+              <!-- Filled Official Brand Showcase View -->
+              <div class="shelf-filled-view relative z-10 h-full flex flex-col justify-between gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="h-8 px-2.5 rounded-lg bg-pureWhite flex items-center justify-center shadow-sm max-w-[140px] overflow-hidden">
+                    ${renderBrandLogoHtml(b, 'h-5')}
+                  </div>
+                  <span class="text-[9px] font-extrabold text-white bg-crimson px-1.5 py-0.5 rounded shrink-0">STOCKED ✓</span>
+                </div>
+                <div class="my-0.5">${b.packSvg}</div>
+                <div class="flex items-center justify-between gap-1 text-[10px] font-bold">
+                  <span class="text-white truncate">${b.products}</span>
+                  <span class="text-white/75 font-mono text-[9px] shrink-0">GST ✓</span>
+                </div>
+              </div>
+            </button>
+          `).join('');
+
+          shelfStepPills.innerHTML = officialBrands.map((b, idx) => `
+            <button type="button" data-sidx="${idx + 1}" class="shelf-pill px-2.5 py-1 rounded-lg bg-deepNavy border border-white/20 text-[10px] font-bold text-white/75 hover:border-crimson transition-colors">
+              0${idx + 1} ${b.name}
+            </button>
+          `).join('');
+
+          retailShelvesGrid.querySelectorAll('.retail-shelf').forEach((card) => {
+            card.addEventListener('click', () => {
+              stopAutoFill();
+              manualShelfCount = Number(card.dataset.sidx);
+              applyShelfState(manualShelfCount);
+            });
+          });
+          shelfStepPills.querySelectorAll('.shelf-pill').forEach((pill) => {
+            pill.addEventListener('click', () => {
+              stopAutoFill();
+              manualShelfCount = Number(pill.dataset.sidx);
+              applyShelfState(manualShelfCount);
+            });
+          });
+        }
+
+        function stopAutoFill() {
+          if (autoFillTimer) {
+            clearInterval(autoFillTimer);
+            autoFillTimer = null;
+          }
+        }
+
+        function applyShelfState(filledCount) {
+          const count = Math.max(0, Math.min(8, filledCount));
+          const cards = retailShelvesGrid.querySelectorAll('.retail-shelf');
+          const pills = shelfStepPills.querySelectorAll('.shelf-pill');
+
+          cards.forEach((card, idx) => {
+            const isFilled = idx < count;
+            const isActive = idx === count - 1;
+            card.classList.toggle('shelf-filled', isFilled);
+            card.classList.toggle('shelf-active', isActive);
+          });
+
+          pills.forEach((pill, idx) => {
+            const isFilled = idx < count;
+            pill.className = isFilled
+              ? 'shelf-pill px-2.5 py-1 rounded-lg bg-crimson text-white text-[10px] font-bold transition-colors'
+              : 'shelf-pill px-2.5 py-1 rounded-lg bg-deepNavy border border-white/20 text-[10px] font-bold text-white/75 hover:border-crimson transition-colors';
+          });
+
+          const beamPct = (count / 8) * 100;
+          const supplyRailBeam = document.getElementById('supplyRailBeam');
+          if (supplyRailBeam) supplyRailBeam.style.width = `${beamPct.toFixed(1)}%`;
+
+          const shopStatusMsg = document.getElementById('shopStatusMsg');
+          const shopStatusBadge = document.getElementById('shopStatusBadge');
+          if (shopStatusMsg && shopStatusBadge) {
+            if (count === 0) {
+              shopStatusMsg.textContent = 'Khali Shelves = Walk-in Customers Ko Complete Variety Nahi Milti';
+              shopStatusBadge.textContent = '0 / 8 BRANDS STOCKED';
+              shopStatusBadge.className = 'px-2 py-0.5 rounded bg-deepNavy text-white/80 font-bold';
+            } else if (count < 8) {
+              shopStatusMsg.textContent = `Stocking ${officialBrands[count - 1].name} (${officialBrands[count - 1].products}) — Complete Retail Variety!`;
+              shopStatusBadge.textContent = `${count} / 8 BRANDS STOCKED`;
+              shopStatusBadge.className = 'px-2 py-0.5 rounded bg-crimson text-white font-bold';
+            } else {
+              shopStatusMsg.textContent = '100% Multi-Brand Counter Ready — All 8 Direct Brands Stocked!';
+              shopStatusBadge.textContent = '8 / 8 BRANDS (100% FULL)';
+              shopStatusBadge.className = 'px-2 py-0.5 rounded bg-crimson text-white font-bold';
+            }
+          }
+
+          let illustrativeTurnover = 85000;
+          for (let i = 0; i < count; i++) {
+            illustrativeTurnover += officialBrands[i].salesAdd;
+          }
+          const gaugePct = Math.round((count / 8) * 100);
+          const arcLength = 276.5;
+          const dashOffset = arcLength * (1 - gaugePct / 100);
+
+          const profitGaugeArc = document.getElementById('profitGaugeArc');
+          if (profitGaugeArc) {
+            profitGaugeArc.setAttribute('stroke-dashoffset', dashOffset.toFixed(1));
+            profitGaugeArc.setAttribute('stroke', count === 0 ? '#1245A8' : '#E60000');
+          }
+          document.getElementById('gaugeCenterText').textContent = `${gaugePct}%`;
+          document.getElementById('gaugePctBadge').textContent = `${gaugePct}% SHELF FILL`;
+          document.getElementById('metricShelves').textContent = count === 8 ? '8 / 8 (100%)' : `${count} / 8`;
+          document.getElementById('metricCategories').textContent = `${count} / 8 Active`;
+          document.getElementById('metricSales').textContent = `${fmtINR(illustrativeTurnover)} / mo`;
+        }
+
+        renderRetailShelvesStructure();
+        applyShelfState(0);
+
+        document.getElementById('autoFillShopBtn').addEventListener('click', () => {
+          stopAutoFill();
+          manualShelfCount = 0;
+          applyShelfState(0);
+          autoFillTimer = setInterval(() => {
+            manualShelfCount++;
+            applyShelfState(manualShelfCount);
+            if (manualShelfCount >= 8) stopAutoFill();
+          }, 480);
+        });
+
+        document.getElementById('resetShopBtn').addEventListener('click', () => {
+          stopAutoFill();
+          manualShelfCount = 0;
+          applyShelfState(0);
+        });
+
+        /* -------------------------------------------------------------------
+           4. 60FPS REQUESTANIMATIONFRAME LOOP (SCROLL ACTS 2, 3, 4)
+        ------------------------------------------------------------------- */
+        const scrollBar = document.getElementById('scrollBar');
+        const act2TrackWrap = document.getElementById('act2TrackWrap');
+        const act2Shuttle = document.getElementById('act2Shuttle');
+        const act2Trail = document.getElementById('act2Trail');
+        const act2Nodes = document.querySelectorAll('.act2-node');
+
+        const act3 = document.getElementById('act3');
+        const vaultDoorL = document.getElementById('vaultDoorL');
+        const vaultDoorR = document.getElementById('vaultDoorR');
+        const vaultSeal = document.getElementById('vaultSeal');
+
+        const act4 = document.getElementById('act4');
+        let lastScrollY = window.scrollY;
+        let lastAppliedScrollShelf = -1;
+
+        function getStickyProgress(el) {
+          if (!el) return 0;
+          const rect = el.getBoundingClientRect();
+          const scrollable = el.offsetHeight - window.innerHeight;
+          if (scrollable <= 10) return clamp01((window.innerHeight - rect.top) / (window.innerHeight + rect.height));
+          return clamp01(-rect.top / scrollable);
+        }
+
+        let p2 = 0, p3 = 0;
+
+        function tick() {
+          const curScrollY = window.scrollY;
+          const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+          if (scrollBar) scrollBar.style.transform = `scaleX(${clamp01(curScrollY / maxScroll).toFixed(4)})`;
+
+          if (Math.abs(curScrollY - lastScrollY) > 18 && manualShelfCount !== null && !autoFillTimer) {
+            manualShelfCount = null;
+          }
+          lastScrollY = curScrollY;
+
+          // ACT 2: Horizontal Shuttle & 5 Nodes (01 APP ORDER always active crimson red via data-at="0")
+          p2 = lerp(p2, getStickyProgress(act2TrackWrap), 0.14);
+          const pct2 = 8 + p2 * 84;
+          if (act2Shuttle) act2Shuttle.style.left = `${pct2.toFixed(1)}%`;
+          if (act2Trail) act2Trail.style.width = `${pct2.toFixed(1)}%`;
+          act2Nodes.forEach((node) => {
+            const threshold = Number(node.dataset.at || 0);
+            const active = p2 >= threshold;
+            node.classList.toggle('bg-crimson', active);
+            node.classList.toggle('border-crimson', active);
+            node.classList.toggle('text-white', active);
+            node.classList.toggle('bg-royalBlue/20', !active);
+            node.classList.toggle('border-white/15', !active);
+            node.classList.toggle('text-white/60', !active);
+          });
+
+          // ACT 3: Split Clamshell Security Vault Doors (B.E.S.T. Reveal)
+          p3 = lerp(p3, getStickyProgress(act3), 0.14);
+          const isMobileView = window.innerWidth < 1024;
+          const openP = isMobileView ? clamp01((p3 - 0.04) / 0.42) : clamp01((p3 - 0.10) / 0.62);
+          if (vaultDoorL) vaultDoorL.style.transform = `translateX(-${(openP * 105).toFixed(1)}%)`;
+          if (vaultDoorR) vaultDoorR.style.transform = `translateX(${(openP * 105).toFixed(1)}%)`;
+          if (vaultSeal) vaultSeal.style.opacity = String(Math.max(0, 1 - openP * 5));
+
+          // ACT 4: Scroll-Driven Retail Shelf Auto-Refill (0 to 8 brands)
+          if (act4 && manualShelfCount === null) {
+            const p4 = getStickyProgress(act4);
+            const targetShelves = Math.min(8, Math.floor(p4 * 8.6));
+            if (targetShelves !== lastAppliedScrollShelf) {
+              lastAppliedScrollShelf = targetShelves;
+              applyShelfState(targetShelves);
+            }
+          }
+
+          requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+
+        /* -------------------------------------------------------------------
+           5. LIVE APPS SUITE — 4-TAB SWITCHER & INTERACTIVE PREVIEWS
+        ------------------------------------------------------------------- */
+        document.querySelectorAll('.app-tab-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const target = btn.dataset.apptab;
+            document.querySelectorAll('.app-tab-btn').forEach((b) => {
+              const on = b.dataset.apptab === target;
+              b.className = on
+                ? 'app-tab-btn px-4 py-2.5 rounded-xl bg-crimson text-white font-bold text-xs'
+                : 'app-tab-btn px-4 py-2.5 rounded-xl bg-royalBlue/25 border border-white/20 text-white/85 hover:border-white font-bold text-xs';
+            });
+            document.querySelectorAll('.app-panel').forEach((p) => p.classList.add('hidden'));
+            const panel = document.getElementById(`appPanel-${target}`);
+            if (panel) panel.classList.remove('hidden');
+          });
+        });
+
+        // TAB 1: DEALER APP INTERACTIVE PREVIEW (8 Brands, NO Slab Discount)
+        const catalog = [
+          { id: 1, brand: 'boAt', name: 'boAt Airdopes 161 (Pack of 10)', price: 8400, stock: 'In Stock' },
+          { id: 2, brand: 'Portronics', name: 'Portronics Adapto 65W GaN (Pack of 10)', price: 11500, stock: 'In Stock' },
+          { id: 3, brand: 'JBL', name: 'JBL Go 4 Portable Speaker (Pack of 5)', price: 13500, stock: 'In Stock' },
+          { id: 4, brand: 'Hikvision', name: 'Hikvision 64GB/128GB OTG Pendrive & Memory Card Pack (20 Pcs)', price: 7800, stock: 'In Stock' },
+          { id: 5, brand: 'GoBoult', name: 'GoBoult Z40 TWS (Pack of 10)', price: 8200, stock: 'In Stock' },
+          { id: 6, brand: 'Velocity', name: 'Velocity 120W Superfast Silicon Cable (Pack of 25)', price: 4250, stock: 'In Stock' },
+          { id: 7, brand: 'Knockout', name: 'Knockout Retail Security Pack (Pack of 10)', price: 9600, stock: 'In Stock' },
+          { id: 8, brand: 'Stuffcool', name: 'Stuffcool 65W GaN Charger (Pack of 10)', price: 12400, stock: 'In Stock' }
+        ];
+        const brands = ['All', 'boAt', 'Portronics', 'JBL', 'Hikvision', 'GoBoult', 'Velocity', 'Knockout', 'Stuffcool'];
+        let selectedBrand = 'All';
+        const cart = { 1: 1, 4: 1 };
+
+        const brandFilterBar = document.getElementById('brandFilterBar');
+        const skuCatalogGrid = document.getElementById('skuCatalogGrid');
+
+        function renderBrandFilters() {
+          brandFilterBar.innerHTML = brands.map((b) => `
+            <button type="button" data-b="${b}" class="brand-pill px-3 py-1.5 rounded-lg text-xs font-bold shrink-0 transition-colors ${
+              b === selectedBrand ? 'bg-deepNavy text-white' : 'bg-coolSlate text-mutedSlate border border-hairline hover:border-deepNavy'
+            }">${b}</button>
+          `).join('');
+          brandFilterBar.querySelectorAll('.brand-pill').forEach((btn) =>
+            btn.addEventListener('click', () => {
+              selectedBrand = btn.dataset.b;
+              renderBrandFilters();
+              renderCatalog();
+            })
+          );
+        }
+
+        function renderCatalog() {
+          const list = selectedBrand === 'All' ? catalog : catalog.filter((i) => i.brand === selectedBrand);
+          skuCatalogGrid.innerHTML = list.map((item) => {
+            const qty = cart[item.id] || 0;
+            return `
+              <div class="p-4 rounded-2xl bg-coolSlate border border-hairline flex flex-col justify-between gap-3 hover:border-royalBlue transition-colors">
+                <div>
+                  <div class="flex items-center justify-between text-[10px] font-bold">
+                    <span class="text-crimson uppercase">${item.brand}</span>
+                    <span class="text-royalBlue">${item.stock}</span>
+                  </div>
+                  <h4 class="font-bold text-sm text-deepNavy mt-1">${item.name}</h4>
+                  <div class="font-extrabold text-base text-deepNavy mt-2">${fmtINR(item.price)}</div>
+                </div>
+                <div class="flex items-center justify-between pt-2.5 border-t border-hairline">
+                  <span class="text-[10px] font-bold text-mutedSlate uppercase">Pack Qty</span>
+                  <div class="flex items-center gap-2">
+                    <button type="button" data-id="${item.id}" data-delta="-1" class="qty-btn w-8 h-8 rounded-lg border border-hairline bg-pureWhite hover:bg-deepNavy hover:text-white font-bold">-</button>
+                    <span class="text-sm font-extrabold w-6 text-center">${qty}</span>
+                    <button type="button" data-id="${item.id}" data-delta="1" class="qty-btn w-8 h-8 rounded-lg bg-deepNavy hover:bg-crimson text-white font-bold">+</button>
+                  </div>
+                </div>
+              </div>
+            `;
+          }).join('');
+
+          skuCatalogGrid.querySelectorAll('.qty-btn').forEach((b) =>
+            b.addEventListener('click', () => {
+              const id = Number(b.dataset.id);
+              cart[id] = Math.max(0, (cart[id] || 0) + Number(b.dataset.delta));
+              renderCatalog();
+              updateCart();
+            })
+          );
+        }
+
+        function getCartMetrics() {
+          let total = 0, packs = 0;
+          const brandSet = new Set();
+          const lines = [];
+          catalog.forEach((item) => {
+            const q = cart[item.id] || 0;
+            if (q > 0) {
+              total += q * item.price;
+              packs += q;
+              brandSet.add(item.brand);
+              lines.push({ name: item.name, qty: q, subtotal: q * item.price });
+            }
+          });
+          const daily = total / 30;
+          return { total, packs, brandCount: brandSet.size, daily, lines };
+        }
+
+        function updateCart() {
+          const m = getCartMetrics();
+          document.getElementById('cartPackCount').textContent = `${m.packs} Packs`;
+          document.getElementById('cartBrandCount').textContent = `${m.brandCount} Brand${m.brandCount === 1 ? '' : 's'} on 1 GST Bill`;
+          document.getElementById('cartTotal').textContent = fmtINR(m.total);
+          document.getElementById('cartDailyPay').textContent = `${fmtINR(m.daily)} / day`;
+        }
+        renderBrandFilters();
+        renderCatalog();
+        updateCart();
+
+        /* -------------------------------------------------------------------
+           6. UNIFIED MODAL HELPERS (SCROLL LOCK, BACKDROP CLICK, ESCAPE KEY)
+        ------------------------------------------------------------------- */
+        const orderPreviewModal = document.getElementById('orderPreviewModal');
+        const modalItemsList = document.getElementById('modalItemsList');
+        const modalOrderSummary = document.getElementById('modalOrderSummary');
+        const modalWaBtn = document.getElementById('modalWaBtn');
+        const videoModal = document.getElementById('videoModal');
+        const vidModalWaBtn = document.getElementById('vidModalWaBtn');
+
+        function lockBodyScroll() { document.body.style.overflow = 'hidden'; }
+        function unlockBodyScrollIfNoModal() {
+          if (orderPreviewModal.classList.contains('hidden') && videoModal.classList.contains('hidden')) {
+            document.body.style.overflow = '';
+          }
+        }
+        function closeOrderModal() {
+          orderPreviewModal.classList.add('hidden');
+          unlockBodyScrollIfNoModal();
+        }
+        function closeVideoModal() {
+          videoModal.classList.add('hidden');
+          unlockBodyScrollIfNoModal();
+        }
+
+        orderPreviewModal.addEventListener('click', (e) => { if (e.target === orderPreviewModal) closeOrderModal(); });
+        videoModal.addEventListener('click', (e) => { if (e.target === videoModal) closeVideoModal(); });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            if (!orderPreviewModal.classList.contains('hidden')) closeOrderModal();
+            if (!videoModal.classList.contains('hidden')) closeVideoModal();
+          }
+        });
+
+        document.getElementById('placeDemoOrderBtn').addEventListener('click', () => {
+          const m = getCartMetrics();
+          modalOrderSummary.textContent = m.packs > 0
+            ? `${m.packs} Packs across ${m.brandCount} brand(s) • Estimated Total: ${fmtINR(m.total)} (Daily Collection Est.: ${fmtINR(m.daily)}/day)`
+            : 'Add any wholesale packs from the preview catalog to test a single-invoice multi-brand order.';
+
+          if (m.lines.length > 0) {
+            modalItemsList.innerHTML = m.lines.map((line) => `
+              <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-coolSlate border border-hairline text-xs">
+                <span class="font-bold text-deepNavy">${line.name} × ${line.qty}</span>
+                <span class="font-extrabold text-crimson shrink-0">${fmtINR(line.subtotal)}</span>
+              </div>
+            `).join('');
+          } else {
+            modalItemsList.innerHTML = `<div class="p-3 rounded-xl bg-coolSlate border border-hairline text-xs text-mutedSlate">No packs selected yet.</div>`;
+          }
+
+          const waMessage = m.packs > 0
+            ? `Hello Yash Marketing,\n\nSample Order Inquiry via www.yashmarketing.co:\n${m.lines.map((l) => `- ${l.name} x${l.qty} (${fmtINR(l.subtotal)})`).join('\n')}\n\nEstimated Wholesale Total: ${fmtINR(m.total)}\nBrands Combined: ${m.brandCount} on 1 GST Bill\nEasy Daily Collection (30-Day Est.): ${fmtINR(m.daily)}/day`
+            : 'Hello Yash Marketing, I would like to request Dealer Ordering App access.';
+          modalWaBtn.href = buildWhatsAppUrl(waMessage);
+
+          orderPreviewModal.classList.remove('hidden');
+          lockBodyScroll();
+        });
+        document.getElementById('closeModalBtn').addEventListener('click', closeOrderModal);
+
+        // TAB 2: ORDERS OS (9-STAGE LIVE TRACKER + LIVE TICKING SLA TIMER)
+        const orderStages = ['Order Placed', 'Ledger OK', 'Billed', 'Picked', 'Barcode QC', 'Photo Proof', 'Packed', 'Dispatched', 'Delivered'];
+        const sampleOrders = {
+          'YM-ORD-8821': { dealer: 'Shree Mobile Shopee, Sangamner', value: '₹44,200 (1 GST Bill)', stage: 8, note: 'Dispatched from Wadiya Park Hub', slaSeconds: 42 * 60 + 18 },
+          'YM-ORD-8824': { dealer: 'Balaji Telecom, Shrirampur', value: '₹68,500 (1 GST Bill)', stage: 6, note: 'Packing Photo Proof Uploaded', slaSeconds: 28 * 60 + 45 },
+          'YM-ORD-8829': { dealer: 'Samarth Mobiles, Ahilyanagar', value: '₹21,800 (1 GST Bill)', stage: 4, note: 'Warehouse Bin Picking Complete', slaSeconds: 51 * 60 + 10 }
+        };
+        const slaCountdownEl = document.getElementById('slaCountdown');
+        let activeOrderId = 'YM-ORD-8821';
+
+        function formatSla(totalSeconds) {
+          const mins = Math.floor(totalSeconds / 60);
+          const secs = totalSeconds % 60;
+          return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+        }
+        function updateSlaDisplay() {
+          if (!slaCountdownEl) return;
+          const currentOrder = sampleOrders[activeOrderId];
+          if (currentOrder) slaCountdownEl.textContent = formatSla(currentOrder.slaSeconds);
+        }
+        setInterval(() => {
+          Object.keys(sampleOrders).forEach((key) => {
+            sampleOrders[key].slaSeconds = sampleOrders[key].slaSeconds > 1 ? sampleOrders[key].slaSeconds - 1 : 59 * 60 + 59;
+          });
+          updateSlaDisplay();
+        }, 1000);
+
+        function renderOrderOs(id) {
+          activeOrderId = id;
+          const o = sampleOrders[id];
+          updateSlaDisplay();
+          document.getElementById('ordersOsContent').innerHTML = `
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+              <div>
+                <div class="font-mono text-xs text-white bg-crimson inline-block px-2 py-0.5 rounded font-bold">${id}</div>
+                <div class="font-bold text-lg text-white mt-1">${o.dealer}</div>
+              </div>
+              <div class="text-right text-xs">
+                <div class="text-white font-extrabold">${o.value}</div>
+                <div class="text-white/75">${o.note}</div>
+              </div>
+            </div>
+            <div class="grid grid-cols-3 sm:grid-cols-9 gap-2">
+              ${orderStages.map((st, idx) => {
+                const done = idx < o.stage;
+                return `<div class="p-2.5 rounded-xl border text-center ${done ? 'bg-royalBlue/35 border-crimson text-white' : 'bg-deepNavy border-white/15 text-white/50'}">
+                  <div class="font-mono text-[10px] font-extrabold ${done ? 'text-white' : 'text-white/50'}">0${idx + 1} ${done ? '✓' : ''}</div>
+                  <div class="text-[10px] font-semibold mt-1">${st}</div>
+                </div>`;
+              }).join('')}
+            </div>
+          `;
+          document.querySelectorAll('.ord-chip').forEach((c) => {
+            c.className = c.dataset.ord === id
+              ? 'ord-chip px-3 py-1.5 rounded-lg bg-crimson text-white font-bold text-xs'
+              : 'ord-chip px-3 py-1.5 rounded-lg bg-deepNavy border border-white/25 text-white font-bold text-xs';
+          });
+        }
+        document.querySelectorAll('.ord-chip').forEach((c) => c.addEventListener('click', () => renderOrderOs(c.dataset.ord)));
+        renderOrderOs('YM-ORD-8821');
+
+        // TAB 3: REPLACEMENT APP (5-STAGE TRACKER)
+        const repTickets = {
+          'YM-REP-4082': { item: 'boAt Airdopes 161 (SN #BT-4082)', dealer: 'Shree Mobile Shopee, Sangamner', status: 'DISPATCHED', stage: 5 },
+          'YM-REP-4119': { item: 'Portronics Adapto 65W GaN (SN #PT-4119)', dealer: 'Balaji Telecom, Shrirampur', status: 'APPROVED', stage: 4 },
+          'YM-REP-4205': { item: 'JBL Go 4 Speaker (SN #JB-4205)', dealer: 'Samarth Mobiles, Ahilyanagar', status: 'ITEM TESTED', stage: 3 }
+        };
+        const repLabels = ['Claim Logged', 'Counter Received', 'Item Tested', 'Approved', 'Dispatched'];
+        function renderRep(id) {
+          const key = String(id || '').trim().toUpperCase();
+          const d = repTickets[key];
+          const err = document.getElementById('repError');
+          if (!d) { err.classList.remove('hidden'); return; }
+          err.classList.add('hidden');
+          document.getElementById('repTicketId').textContent = key;
+          document.getElementById('repItemName').textContent = d.item;
+          document.getElementById('repDealerMeta').textContent = `Dealer: ${d.dealer}`;
+          document.getElementById('repStatusPill').textContent = d.status;
+          document.getElementById('repStagesGrid').innerHTML = repLabels.map((lbl, idx) => {
+            const done = idx < d.stage;
+            return `<div class="p-3 rounded-xl border ${done ? 'bg-royalBlue/35 border-crimson text-white' : 'bg-[#08173A] border-white/15 text-white/50'}">
+              <div class="font-mono text-[10px] font-extrabold">0${idx + 1} ${done ? '✓' : ''}</div>
+              <div class="text-[11px] font-semibold mt-1">${lbl}</div>
+            </div>`;
+          }).join('');
+          document.querySelectorAll('.rep-chip').forEach((c) => {
+            c.className = c.dataset.ticket === key
+              ? 'rep-chip px-3 py-1.5 rounded-lg bg-crimson text-white font-bold text-xs'
+              : 'rep-chip px-3 py-1.5 rounded-lg bg-deepNavy border border-white/25 text-white font-bold text-xs';
+          });
+        }
+        document.querySelectorAll('.rep-chip').forEach((c) => c.addEventListener('click', () => {
+          document.getElementById('repInput').value = c.dataset.ticket;
+          renderRep(c.dataset.ticket);
+        }));
+        document.getElementById('repLookupForm').addEventListener('submit', (e) => {
+          e.preventDefault();
+          renderRep(document.getElementById('repInput').value);
+        });
+        renderRep('YM-REP-4082');
+
+        // Video Preview Modal
+        document.querySelectorAll('.video-card').forEach((card) => {
+          card.addEventListener('click', () => {
+            const title = card.dataset.vidtitle;
+            document.getElementById('vidModalTitle').textContent = title;
+            document.getElementById('vidModalDesc').textContent = card.dataset.viddesc;
+            if (vidModalWaBtn) {
+              vidModalWaBtn.href = buildWhatsAppUrl(`Hello Yash Marketing, please share the full live video for "${title}".`);
+            }
+            videoModal.classList.remove('hidden');
+            lockBodyScroll();
+          });
+        });
+        document.getElementById('closeVidModalBtn').addEventListener('click', closeVideoModal);
+
+        // WhatsApp-First Partner Inquiry Form (+91 83788 11922)
+        document.getElementById('partnerForm').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const shop = document.getElementById('pShop').value.trim();
+          const name = document.getElementById('pName').value.trim();
+          const city = document.getElementById('pCity').value.trim();
+          const phone = document.getElementById('pPhone').value.trim();
+          const type = document.getElementById('pType').value;
+          const msgText = document.getElementById('pMsg').value.trim() || 'N/A';
+
+          const waMessage = [
+            'Hello Yash Marketing Team,',
+            '',
+            `*Inquiry Type:* ${type}`,
+            `*Shop / Business:* ${shop}`,
+            `*Name:* ${name}`,
+            `*City / Area:* ${city}`,
+            `*Phone:* ${phone}`,
+            `*Message:* ${msgText}`
+          ].join('\n');
+
+          const url = buildWhatsAppUrl(waMessage);
+          document.getElementById('partnerWaLink').href = url;
+          document.getElementById('partnerConfirm').classList.remove('hidden');
+          window.open(url, '_blank', 'noopener,noreferrer');
+        });
+      } catch (err) {
+        console.error('Yash Marketing Engine Error:', err);
+      }
+    })();
+  </script>
+</body>
+</html>
+```
